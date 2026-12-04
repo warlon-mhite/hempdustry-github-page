@@ -181,13 +181,13 @@ main { counter-reset: section; }
 
 main > section { scroll-margin-top: 4.5rem; }
 
-main > section:not(.hero):not(.stats) {
+main > section:not(.hero):not(.stats):not(.next-up) {
   counter-increment: section;
   padding-block: var(--space-7);
   border-top: 1px solid var(--ink-15);
 }
 
-main > section:not(.hero):not(.stats) > .container > h2::before {
+main > section:not(.hero):not(.stats):not(.next-up) > .container > h2::before {
   content: counter(section, decimal-leading-zero);
   display: block;
   font-size: var(--text-micro);
@@ -1827,12 +1827,112 @@ h2 {
 .bento .plate { display: flex; flex-direction: column; }
 .bento .plate img { flex: 1; object-fit: cover; min-height: 0; }
 
-.later {
-  margin-top: var(--space-6);
-  max-width: 52rem;
+/* ==========================================================================
+   Roadmap — the next three updates, side by side; the one nearly out is
+   drawn in leaf, the ones further off in a dashed frame
+   ========================================================================== */
+
+.milestones {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  counter-reset: none;
 }
 
-.later h3 {
+.milestone {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  padding: var(--space-3);
+  border: 1px dashed var(--ink-35);
+  background: var(--paper);
+}
+
+.milestone.is-now {
+  border: 2px solid var(--leaf);
+  background: var(--leaf-wash);
+}
+
+.ms-ver {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  font-size: clamp(2rem, 1.6rem + 1.4vw, 2.75rem);
+  font-weight: 900;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--ink-35);
+  margin-bottom: var(--space-1);
+}
+
+.is-now .ms-ver { color: var(--leaf); }
+
+.ms-state {
+  font-size: var(--text-micro);
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  padding: 0.3rem 0.55rem;
+  border: 1px solid var(--ink-35);
+  color: var(--ink-60);
+}
+
+.is-now .ms-state {
+  background: var(--leaf);
+  border-color: var(--leaf);
+  color: var(--on-leaf);
+}
+
+.milestone h3 {
+  font-size: var(--text-h3);
+  margin-bottom: 0.35rem;
+}
+
+.ms-lede {
+  color: var(--ink-85);
+  margin-bottom: var(--space-2);
+}
+
+.milestone ul { margin-bottom: var(--space-1); }
+
+.milestone ul li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  padding-block: 0.6rem;
+  border-top: 1px solid var(--ink-15);
+  font-size: var(--text-small);
+  color: var(--ink-85);
+}
+
+.milestone ul li img { width: 24px; height: 24px; flex-shrink: 0; }
+
+.ms-link {
+  margin-top: auto;
+  font-size: var(--text-small);
+  font-weight: 700;
+}
+
+.ms-link a::after { content: " \2191"; }
+
+/* ==========================================================================
+   2.2 — the short band under the trailer
+   ========================================================================== */
+
+.next-up {
+  padding-block: var(--space-6);
+  background: var(--leaf-wash);
+  border-top: 1px solid var(--ink);
+}
+
+.next-up-head { max-width: 46rem; }
+
+.next-up-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
   font-size: var(--text-micro);
   font-weight: 800;
   letter-spacing: 0.2em;
@@ -1841,18 +1941,88 @@ h2 {
   margin-bottom: var(--space-2);
 }
 
-.later li {
-  display: flex;
-  align-items: baseline;
-  gap: 0.5rem;
-  flex-wrap: wrap;
-  padding-block: var(--space-2);
-  border-bottom: 1px solid var(--ink-15);
+.next-up-dot {
+  width: 0.6rem;
+  height: 0.6rem;
+  background: var(--leaf-bright);
+  animation: next-up-blink 1.6s steps(2, jump-none) infinite;
+}
+
+@keyframes next-up-blink {
+  from { opacity: 1; }
+  to   { opacity: 0.25; }
+}
+
+.next-up h2 { margin-bottom: var(--space-2); }
+
+.next-up-ver {
+  color: var(--leaf);
+  margin-right: 0.15em;
+}
+
+.next-up-lede {
+  font-size: var(--text-lede);
+  line-height: 1.5;
   color: var(--ink-85);
 }
 
-.later li img { width: 24px; height: 24px; align-self: center; }
-.later b { color: var(--ink); }
+/* the plants: one row of slots, a name and where it grows under each */
+.strain-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(7.25rem, 1fr));
+  gap: var(--space-2) var(--space-1);
+  margin-top: var(--space-5);
+}
+
+.strain-strip li {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 0.15rem;
+}
+
+.strain-strip .slot { margin-bottom: 0.4rem; }
+.strain-strip b { font-size: var(--text-small); line-height: 1.2; }
+.strain-strip small { font-size: var(--text-micro); color: var(--ink-60); line-height: 1.25; }
+
+/* one strain stays a secret: its buds as a black shape */
+.strain-secret img { filter: brightness(0); opacity: 0.75; }
+.strain-secret b { letter-spacing: 0.2em; }
+
+.next-up-grid {
+  display: grid;
+  gap: var(--space-3);
+  grid-template-columns: 1fr;
+  margin-top: var(--space-5);
+}
+
+@media (min-width: 40rem) { .next-up-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (min-width: 64rem) { .next-up-grid { grid-template-columns: repeat(3, 1fr); } }
+
+.next-up-grid li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  column-gap: var(--space-2);
+  align-items: start;
+  align-content: start;
+  padding: var(--space-2);
+  background: var(--paper);
+  border: 1px solid var(--ink-15);
+}
+
+.next-up-grid .slot { grid-row: span 2; }
+.next-up-grid h3 { font-size: var(--text-h3); margin-bottom: 0.25rem; }
+.next-up-grid p { font-size: var(--text-small); color: var(--ink-85); }
+
+.next-up-foot {
+  margin-top: var(--space-4);
+  font-size: var(--text-small);
+  color: var(--ink-60);
+  max-width: 70ch;
+}
+
+.next-up-foot a { font-weight: 700; }
 
 /* ==========================================================================
    About — the story as a timeline: a rail with a square marker per chapter,
@@ -3027,20 +3197,31 @@ a.dl-mirror:hover .logo { color: var(--paper); }
   .m-rail.block-grid > li,
   .m-rail.device-grid > li,
   .m-rail.oss-can > li,
-  .m-rail > .wiki-col,
-  .m-rail > .later {
+  .m-rail > .wiki-col {
     padding: var(--space-2);
     border: 1px solid var(--ink-15);
     background: var(--paper-dim);
   }
   .m-rail.oss-can { border-top: 0; }
   .m-rail.oss-can > li { flex-direction: column; gap: var(--space-1); align-items: flex-start; }
-  .m-rail > .later { max-width: none; }
-  .m-rail > .later li { padding-block: 0.6rem; }
-  .m-rail > .later li:last-child { border-bottom: 0; }
   .m-rail > .wiki-col a:last-child { border-bottom: 0; }
   .m-rail.device-grid > li .slot { margin-bottom: var(--space-1); }
-  .later-rail { margin-top: var(--space-4); }
+  .m-rail > .milestone { padding: var(--space-2); }
+
+  /* the 2.2 band: the plants slide by in one row, the cards swipe */
+  .next-up { padding-block: var(--space-5); }
+  .strain-strip {
+    display: flex;
+    gap: var(--space-1);
+    overflow-x: auto;
+    scrollbar-width: none;
+    margin-inline: calc(-1 * var(--container-pad));
+    padding-inline: var(--container-pad);
+    margin-top: var(--space-4);
+  }
+  .strain-strip::-webkit-scrollbar { display: none; }
+  .strain-strip li { flex: 0 0 6.5rem; }
+  .next-up-grid { margin-top: var(--space-4); }
   .bento.m-rail .plate { display: block; }
 
   .m-dots {

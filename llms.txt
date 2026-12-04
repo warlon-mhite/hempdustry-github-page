@@ -37,9 +37,11 @@ These use things Minecraft 26.1 and 26.2 added, so the 1.21.x builds do not have
 - Hemp grows on any soil another mod adds to Minecraft's crop tags.
 - On NeoForge 26.2 the footbag gets about half the kick and jelly legs only slide; on 26.3 NeoForge matches Fabric.
 
-## Coming later (ideas, no dates)
+## Roadmap (no dates)
 
-Warped Kush and Crimson (Nether strains), Ruderalis, Industrial Hemp and Ditchweed. Someday: custom High and Munchies effects with tolerance, a hemprepreneur villager, a pillager dealer's hideout.
+- 2.2.0, Strains & Genetics (almost there; ships once the German, Spanish and Russian translations are done; Minecraft 26.3, 1.21.11 and 1.21.1, Fabric and NeoForge): nine new strains (Warped Kush, Crimson Weed, Ender Haze, Echo OG, Maui Wowie, White Widow, Cherry Wine, Ruderalis and one to find) plus Industrial Hemp and its wild form Ditchweed; genetics on every plant (chemotype THC/CBD/CBG/none, terpene, potency, resin, four resistances) and bud tiers (Mids, Dank, Top Shelf, Epic); the Stash Jar in four sizes; a grow-room climate (Grow Fan, Dehumidifier, Hygrometer, UV-C Lamp); creepers that smell a stash; smoking animations; two new effects, Averted Gaze and Hush. A 2.1 world opens on it as it is.
+- 2.3.0, Villagers & Economy (being designed): new village jobs and hemp trades for vanilla professions, villagers with their own taste, a different wandering trader now and then, illagers who aren't all enemies.
+- 2.4.0, Breeding & Botany (ideas): mother plants, pollen carried on the air, crossing and naming your own strains.
 
 ## Links
 
