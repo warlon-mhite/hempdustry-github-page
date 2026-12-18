@@ -97,6 +97,7 @@
             <summary>Explore<span class="chev" aria-hidden="true"></span></summary>
             <ul class="explore-menu">
               <li><a href="#grow"><span class="slot"><img src="assets/icons/indica_seeds.png" alt="" width="16" height="16"></span>Grow</a></li>
+              <li><a href="#strains"><span class="slot"><img src="assets/icons/ender_haze_buds.png" alt="" width="16" height="16"></span>Strains</a></li>
               <li><a href="#indoor"><span class="slot"><img src="assets/icons/grow_lamp.png" alt="" width="16" height="16"></span>Grow indoors</a></li>
               <li><a href="#smoke"><span class="slot"><img src="assets/icons/bong.png" alt="" width="16" height="16"></span>Smoke</a></li>
               <li><a href="#hash"><span class="slot"><img src="assets/icons/hashish.png" alt="" width="16" height="16"></span>Hash</a></li>
@@ -207,7 +208,7 @@
   <section class="stats" aria-label="In numbers">
     <div class="container">
       <ul class="stat-grid">
-        <li><a href="#grow"><b>3</b> strains</a></li>
+        <li><a href="#strains"><b>12</b> plants</a></li>
         <li><a href="#smoke"><b>4</b> ways to smoke</a></li>
         <li><a href="#hash"><b>5</b> kinds of hash</a></li>
         <li><a href="#advancements"><b>42</b> advancements</a></li>
@@ -241,36 +242,12 @@
   <section id="grow" class="feature" data-more="More on growing">
     <div class="container">
       <h2>Grow your own</h2>
-      <p class="lede">Three strains, three very different plants.</p>
+      <p class="lede">Plant it, trim it, harvest it. Every strain has its own ground and its own light, but the rules of the field are the same.</p>
 
       <figure class="plate plate-wide">
         <img src="assets/shots/crops-1600.webp" srcset="assets/shots/crops-800.webp 800w, assets/shots/crops-1600.webp 1600w" sizes="(min-width: 90rem) 84rem, 100vw" alt="A long bed of farmland with Purple Kush growing from seedling to ripe on the left and Lemon Haze on the right, the seeds, buds, leaves and stems displayed on the shelf above." width="1600" height="318" loading="lazy">
         <figcaption><span>Plate 02</span> Seedling to harvest. Purple Kush left, Lemon Haze right.</figcaption>
       </figure>
-
-      <div class="strain-grid">
-        <article class="strain">
-          <span class="slot slot-lg"><img src="assets/icons/indica_buds.png" alt="" width="16" height="16"></span>
-          <div>
-            <h3>Purple Kush</h3>
-            <p>Short and leafy, two blocks tall. Grows wild in jungles, swamps and lush caves.</p>
-          </div>
-        </article>
-        <article class="strain">
-          <span class="slot slot-lg"><img src="assets/icons/sativa_buds.png" alt="" width="16" height="16"></span>
-          <div>
-            <h3>Lemon Haze</h3>
-            <p>Three blocks tall, slower, wants headroom. Pays out in stems. Grows wild from savanna to badlands.</p>
-          </div>
-        </article>
-        <article class="strain">
-          <span class="slot slot-lg"><img src="assets/icons/beldia_buds.png" alt="" width="16" height="16"></span>
-          <div>
-            <h3>Beldía</h3>
-            <p>The Rif's landrace, the plant Moroccan hash came from. Won't touch farmland: it wants sand with water close by. Wild on desert riverbanks, seeds in desert temples and suspicious sand.</p>
-          </div>
-        </article>
-      </div>
 
       <figure class="plate plate-wide m-more">
         <img src="assets/shots/beldia-bank-1600.webp" srcset="assets/shots/beldia-bank-800.webp 800w, assets/shots/beldia-bank-1600.webp 1600w" sizes="(min-width: 90rem) 84rem, 100vw" alt="Ripe Beldía plants growing on the sand either side of a channel off a desert river, a whitewashed house with an orange and white awning behind them, a camel and a wandering trader by the door, and a happy ghast in a hemp harness hanging in the sky." width="1600" height="900" loading="lazy">
@@ -284,6 +261,59 @@
       </ul>
 
       <p class="wiki-more"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"><span>On the wiki:</span> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Strains" target="_blank" rel="noopener noreferrer">Strains</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Growing-Hemp" target="_blank" rel="noopener noreferrer">Growing Hemp</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Finding-Hemp" target="_blank" rel="noopener noreferrer">Finding Hemp</a></p>
+    </div>
+  </section>
+
+  <section id="strains" class="strains" aria-labelledby="strains-title">
+    <div class="container">
+      <h2 id="strains-title">Pick a strain</h2>
+      <p class="lede">Twelve plants, from a farmland field to the deep dark, the Nether, the End and the bottom of the sea.<span class="strains-hint"> Take a packet off the rack and turn it over.</span></p>
+
+      <div class="strains-app" data-strains hidden>
+        <div class="strains-tools">
+          <div class="strain-views" role="group" aria-label="How to show them">
+            <button type="button" data-show="rack" aria-pressed="true">Seed rack</button>
+            <button type="button" data-show="lineup" aria-pressed="false">Line-up</button>
+            <button type="button" data-show="table" aria-pressed="false">Side by side</button>
+          </div>
+          <div class="strain-filters" role="group" aria-label="Where they grow">
+            <button type="button" data-filter="all" aria-pressed="true">All</button>
+            <button type="button" data-filter="overworld" aria-pressed="false">Overworld</button>
+            <button type="button" data-filter="nether" aria-pressed="false">Nether</button>
+            <button type="button" data-filter="end" aria-pressed="false">The End</button>
+            <button type="button" data-filter="deep" aria-pressed="false">Deep Dark</button>
+            <button type="button" data-filter="ocean" aria-pressed="false">Ocean</button>
+          </div>
+        </div>
+        <div class="strain-pane" data-view="rack"></div>
+        <div class="strain-pane" data-view="lineup" hidden>
+          <div class="lineup-tools" role="group" aria-label="Order">
+            <span>Order by</span>
+            <button type="button" data-line-sort="height" aria-pressed="true">Height</button>
+            <button type="button" data-line-sort="world" aria-pressed="false">World</button>
+          </div>
+        </div>
+        <div class="strain-pane" data-view="table" hidden></div>
+      </div>
+
+      <ol class="strain-plain" data-strains-static>
+        <li><span class="slot"><img src="assets/icons/indica_buds.png" alt="" width="16" height="16"></span><div><h3>Purple Kush</h3><p>Short and leafy, two blocks tall. Plains, jungles, swamps and lush caves.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/sativa_buds.png" alt="" width="16" height="16"></span><div><h3>Lemon Haze</h3><p>Three blocks tall, slower, pays out in stems. Savanna to badlands.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/beldia_buds.png" alt="" width="16" height="16"></span><div><h3>Beld&iacute;a</h3><p>The plant Moroccan hash came from. Grows on sand by water; every bud counts twice at the Sifting Box.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/hemp_stem.png" alt="" width="16" height="16"></span><div><h3>Industrial Hemp</h3><p>The fibre crop: three blocks of stem, no buds. Its wild form, Ditchweed, grows by water.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/ruderalis_buds.png" alt="" width="16" height="16"></span><div><h3>Ruderalis</h3><p>The wild ancestor, one block tall, on the ground a sniffer digs. Nothing hurries it.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/cherry_wine_buds.png" alt="" width="16" height="16"></span><div><h3>Cherry Wine</h3><p>The first CBD strain, from the cherry groves: Regeneration, no high.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/white_widow_buds.png" alt="" width="16" height="16"></span><div><h3>White Widow</h3><p>White with resin, from the pale garden. Needs its light by day, hates it at night.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/warped_kush_buds.png" alt="" width="16" height="16"></span><div><h3>Warped Kush</h3><p>The Nether's cannabis, on warped nylium. No light, no water, no bone meal.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/crimson_buds.png" alt="" width="16" height="16"></span><div><h3>Crimson Weed</h3><p>Hangs from the underside of a nether wart block. Three buds a harvest.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/ender_haze_buds.png" alt="" width="16" height="16"></span><div><h3>Ender Haze</h3><p>Five blocks tall on End stone. Break one and the endermen come for you.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/echo_og_buds.png" alt="" width="16" height="16"></span><div><h3>Echo OG</h3><p>Grows on sculk in the dark, fed on experience. Smoked, a Warden can't hear you.</p></div></li>
+        <li><span class="slot"><img src="assets/icons/maui_wowie_buds.png" alt="" width="16" height="16"></span><div><h3>Maui Wowie</h3><p>Three blocks tall, all under water, in a seagrass meadow.</p></div></li>
+      </ol>
+
+      <p class="strains-secret"><span class="slot"><img src="assets/icons/dud_weed_buds.png" alt="" width="16" height="16"></span><span>And one more that grows nowhere wild. Nobody's going to tell you where it comes from.</span></p>
+
+      <p class="wiki-more"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"><span>On the wiki:</span> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Strains" target="_blank" rel="noopener noreferrer">Strains</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Genetics" target="_blank" rel="noopener noreferrer">Genetics</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Finding-Hemp" target="_blank" rel="noopener noreferrer">Finding Hemp</a></p>
     </div>
   </section>
 
@@ -1498,6 +1528,7 @@
 
 <script src="assets/js/config-tool.js" defer></script>
 <script src="assets/js/advancements.js" defer></script>
+<script src="assets/js/strains.js" defer></script>
 <script src="assets/js/phone.js" defer></script>
 <script>
   // Light up what the reader is on: the section's own link, or "Explore" for a section listed in its menu,
