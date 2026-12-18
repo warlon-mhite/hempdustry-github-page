@@ -188,9 +188,9 @@
       </ul>
 
       <ul class="next-up-grid m-rail" aria-label="What 2.2 brings">
-        <li><span class="slot"><img src="assets/icons/indica_seeds.png" alt="" width="16" height="16"></span><h3>Genes in every plant</h3><p>A chemotype (THC, CBD, CBG or nothing at all), a terpene you can smell, a potency, its resin and four resistances. At harvest each bud comes out Mids, Dank, Top Shelf or Epic.</p></li>
+        <li><span class="slot"><img src="assets/icons/indica_seeds.png" alt="" width="16" height="16"></span><h3>Genes in every plant</h3><p>A chemotype (THC, CBD, CBG or nothing at all), a terpene you can smell, a potency, its resin and four resistances. At harvest each bud comes out Mids, Dank, Top Shelf or Epic. <a href="#genetics">The genes.</a></p></li>
         <li><span class="slot"><img src="assets/icons/stash_jar.png" alt="" width="16" height="16"></span><h3>The Stash Jar</h3><p>A bundle for buds that stands as a block. Four sizes, up to a Netherite jar that shrugs off lava. Open it and it lets out a puff of its smell. <a href="#stash-jar">The jars.</a></p></li>
-        <li><span class="slot"><img src="assets/icons/hygrometer.png" alt="" width="16" height="16"></span><h3>A climate to manage</h3><p>Mildew now reads the air and the damp. A Grow Fan, a Dehumidifier, a Hygrometer on the wall and a UV-C Lamp for the night shift.</p></li>
+        <li><span class="slot"><img src="assets/icons/hygrometer.png" alt="" width="16" height="16"></span><h3>A climate to manage</h3><p>Mildew now reads the air and the damp. A Grow Fan, a Dehumidifier, a Hygrometer on the wall and a UV-C Lamp for the night shift. <a href="#climate">The climate.</a></p></li>
         <li><span class="slot"><img src="assets/icons/gunpowder.png" alt="" width="16" height="16"></span><h3>Creepers smell stash</h3><p>Open a chest of buds and the creepers nearby come sniffing. Loose buds in your pockets give you away, and a ripe field draws them in.</p></li>
         <li><span class="slot"><img src="assets/icons/sativa_spliff.png" alt="" width="16" height="16"></span><h3>Smoking you can see</h3><p>Hold to draw. Other players see the spliff, pipe or bong at your mouth, the ember glows as you pull, and a cough jolts your head.</p></li>
         <li><span class="slot"><img src="assets/icons/ender_haze_buds.png" alt="" width="16" height="16"></span><h3>Strange new highs</h3><p>On <i>Averted Gaze</i>, endermen look straight through you. On <i>Hush</i>, a Warden can't hear a single step.</p></li>
@@ -237,16 +237,16 @@
       </figure>
 
       <ul class="tips m-more">
-        <li><b>Trim it.</b> Shear a growing plant twice and the harvest leans toward buds. Or don't, it grows anyway.</li>
+        <li><b>Trim it.</b> Shear a growing plant twice and the harvest leans toward buds. A dispenser with shears trims for you, but only a hand rubs a ripe plant for charas.</li>
         <li><b>Find it.</b> Seeds drop from tall grass and turn up in chests and village houses. Wild plants are rare, shear one up for a flower pot.</li>
-        <li><b>Farm life.</b> Bees pollinate it. Chickens and parrots eat the seeds. Goats go for the leaves. Farmer villagers sow and reap it like wheat. And now and then a creeper wanders into a grown field and hides in it, so wall and light the big ones.</li>
+        <li><b>Farm life.</b> Bees pollinate it. Chickens and parrots eat the seeds. Goats go for the leaves. Farmer villagers sow and reap it like wheat. And creepers hide in a grown field, more of them the riper it gets, so wall and light the big ones.</li>
       </ul>
 
       <p class="wiki-more"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"><span>On the wiki:</span> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Strains" target="_blank" rel="noopener noreferrer">Strains</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Growing-Hemp" target="_blank" rel="noopener noreferrer">Growing Hemp</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Finding-Hemp" target="_blank" rel="noopener noreferrer">Finding Hemp</a></p>
     </div>
   </section>
 
-  <section id="strains" class="strains" aria-labelledby="strains-title">
+  <section id="strains" class="strains" aria-labelledby="strains-title" data-more="More on genetics">
     <div class="container">
       <h2 id="strains-title">Pick a strain</h2>
       <p class="lede">Twelve plants, from a farmland field to the deep dark, the Nether, the End and the bottom of the sea.<span class="strains-hint"> Take a packet off the rack and turn it over.</span></p>
@@ -295,6 +295,51 @@
 
       <p class="strains-secret"><span class="slot"><img src="assets/icons/dud_weed_buds.png" alt="" width="16" height="16"></span><span>And one more that grows nowhere wild. Nobody's going to tell you where it comes from.</span></p>
 
+      <div class="genetics" id="genetics">
+        <h3 class="genetics-title">Every plant its own genes</h3>
+        <p class="genetics-lede">What a strain makes and what it smells of never change. The rest is rolled for each plant as it goes in the ground, and at harvest your care decides the tier.</p>
+
+        <div class="genetics-grid">
+          <figure class="mc-tip-fig">
+            <div class="mc-tip" role="img" aria-label="A White Widow bud's tooltip: White Widow Buds in aqua, then THC-dominant, High potency, Very resinous, Top Shelf, and Nerolidol in brown.">
+              <p class="mc-tip-name" style="color: #55ffff">White Widow Buds</p>
+              <p>THC-dominant</p>
+              <p>High potency</p>
+              <p>Very resinous</p>
+              <p>Top Shelf</p>
+              <p style="color: #b0835a">Nerolidol</p>
+            </div>
+            <figcaption>A White Widow bud, as its tooltip reads it.</figcaption>
+          </figure>
+
+          <ol class="gene-list m-rail" aria-label="What a bud carries">
+            <li><h4>Chemotype</h4><p>THC, CBD, both, CBG or nothing at all. The strain's own, and it follows the bud into leaves, hash, butter and edibles. A crafting grid never mixes two kinds of leaf or hash.</p></li>
+            <li><h4>Potency</h4><p>Low, Mid, High or, rarely, Extra-High in red. A stronger bud puts more THC in the bowl and gives more in the Decarboxylator, 3 to 6.</p></li>
+            <li><h4>Resin</h4><p>From very low to very resinous. More kief at the sieve and better odds of charas from the rub, never a stronger hash.</p></li>
+            <li><h4>Tier</h4><p class="tier-ladder" aria-label="Mids, Dank, Top Shelf, Epic"><span>Mids</span><span>Dank</span><span style="color: #55ffff">Top Shelf</span><span style="color: #ff55ff">Epic</span></p><p>One roll for the whole harvest. Smoother and longer, never stronger: an Epic bud's effects last half again as long, and it never makes you cough.</p></li>
+            <li><h4>Terpene</h4><p>The smell, named in its own colour. It changes no effect, but it tints the smoke, the vapour and a Stash Jar's puff.</p></li>
+          </ol>
+        </div>
+
+        <div class="genetics-more m-more">
+          <div class="grow-luck">
+            <h4>What lifts the tier</h4>
+            <ul class="luck-list">
+              <li><b>+1</b><span>for each trim window you used</span></li>
+              <li><b>+1</b><span>for the sun at every step, or +2 for a Grow Lamp</span></li>
+              <li><b>+1</b><span>for a Hydro Tray kept running at every step</span></li>
+              <li><b>+1</b><span>for each level of Luck on whoever breaks it</span></li>
+              <li><b>&minus;1 to +2</b><span>from a quality gene you never see</span></li>
+            </ul>
+            <p class="small">Top Shelf takes grow luck of 1, Epic 4. A stressed or mildewed plant is all Mids. A sealed room under Grow Lamps beats the sun.</p>
+          </div>
+          <div class="resists">
+            <h4>And four you never see</h4>
+            <p>Each plant is also rolled against <b>dry ground</b>, <b>overwatering</b>, <b>losing its light</b> and <b>mildew</b>, from very weak (twice the odds) to very resistant (a quarter). They show only in how it fares. Each seed packet above names its strain's most likely step.</p>
+          </div>
+        </div>
+      </div>
+
       <p class="wiki-more"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"><span>On the wiki:</span> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Strains" target="_blank" rel="noopener noreferrer">Strains</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Genetics" target="_blank" rel="noopener noreferrer">Genetics</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Finding-Hemp" target="_blank" rel="noopener noreferrer">Finding Hemp</a></p>
     </div>
   </section>
@@ -338,7 +383,45 @@
         </div>
       </div>
 
-      <p class="wiki-more"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"><span>On the wiki:</span> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Indoor-Growing" target="_blank" rel="noopener noreferrer">Indoor Growing</a></p>
+      <div class="climate" id="climate">
+        <h3 class="climate-title">The air in the room</h3>
+        <p class="climate-lede">A roof keeps the rain off and the air still, and still, damp air is where powdery mildew grows. Four blocks keep a grow room's climate.</p>
+
+        <figure class="plate plate-wide">
+          <img src="assets/shots/grow-room-night-1600.webp" srcset="assets/shots/grow-room-night-800.webp 800w, assets/shots/grow-room-night-1600.webp 1600w" sizes="(min-width: 90rem) 84rem, 100vw" alt="A sealed hemp-brick grow room at night. Cherry Wine on the left and Purple Kush on the right grow in two long beds. The Grow Lamps on the ceiling are dark; two UV-C Lamps glow pale blue over the beds. A dial hangs on each wall and a fan sits on the far wall, puffs of air drifting down the aisle." width="1600" height="900" loading="lazy">
+          <figcaption><span>Plate 06</span> The night shift. Grow Lamps off, UV-C Lamps on over Cherry Wine and Purple Kush.</figcaption>
+        </figure>
+
+        <ul class="soon-grid climate-blocks m-rail" aria-label="Climate blocks">
+          <li><span class="slot"><img src="assets/icons/grow_fan.png" alt="" width="64" height="64"></span><h3>Grow Fan</h3><p>Stirs a sealed room's air down a lane 9 blocks long and 5 wide. A plant that grew in its wind all the way gives one more stem.</p></li>
+          <li><span class="slot"><img src="assets/icons/dehumidifier.png" alt="" width="64" height="64"></span><h3>Dehumidifier</h3><p>Dries a roofed room, 9 by 9, by two steps. The water it takes out drips into a cauldron, or fills a bottle or a bucket.</p></li>
+          <li><span class="slot"><img src="assets/icons/hygrometer.png" alt="" width="16" height="16"></span><h3>Hygrometer</h3><p>A dial on the wall that reads the dampest plant near it. Wire a comparator from it to a Dehumidifier and it runs only when the room is damp.</p></li>
+          <li><span class="slot"><img src="assets/icons/uvc_lamp.png" alt="" width="64" height="64"></span><h3>UV-C Lamp</h3><p>Powered, it switches on at nightfall over the 5 by 5 plants below. It halves their odds and now and then clears mildew. It gives no light, so the night stays dark.</p></li>
+        </ul>
+
+        <div class="mildew">
+          <div class="mildew-steps">
+            <h4>Mildew, in three steps</h4>
+            <ol>
+              <li><span class="mildew-bar" style="--odds: 8%" aria-hidden="true"></span><b>A field is nearly safe.</b> About one plant in 200 catches it on the way to ripe.</li>
+              <li><span class="mildew-bar" style="--odds: 25%" aria-hidden="true"></span><b>Under glass, three times likelier.</b> The sun still stirs the air.</li>
+              <li><span class="mildew-bar" style="--odds: 100%" aria-hidden="true"></span><b>A sealed, damp room is likeliest.</b> Still air, and water in the room or a Hydro Tray: in the plains, about one plant in 18. A fan and a Dehumidifier take it back to one in 140.</li>
+            </ol>
+            <p class="small">A mildewed plant never dies, but a quarter of its buds turn to schwag and the rest are Mids. It passes only to the plants touching it, so a one-block gap stops it. Shears in a trim window clear it.</p>
+          </div>
+          <div class="mildew-read m-more">
+            <h4>How to read it</h4>
+            <ul>
+              <li><span class="slot"><img src="assets/icons/hygrometer.png" alt="" width="16" height="16"></span><p><b>The Hygrometer's needle.</b> Left is dry, right is damp, and the face goes from straw to deep blue.</p></li>
+              <li><span class="slot"><img src="assets/icons/spyglass.png" alt="" width="16" height="16"></span><p><b>Jade or WTHIT</b>, if your pack has one: <i>Air: Stirred · Humidity: Damp</i> under the crosshair, and <i>Powdery Mildew</i> when a plant has it.</p></li>
+              <li><span class="slot slot-key" aria-hidden="true">F3</span><p><b>The debug screen</b> lists a plant's <code>mildew</code>: clean, mildewed or sulfured.</p></li>
+            </ul>
+            <p class="small">A damp room shows it before any plant is sick: under a roof, the leaves drip.</p>
+          </div>
+        </div>
+      </div>
+
+      <p class="wiki-more"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"><span>On the wiki:</span> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Indoor-Growing" target="_blank" rel="noopener noreferrer">Indoor Growing</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Grow-Climate" target="_blank" rel="noopener noreferrer">Grow Climate</a></p>
     </div>
   </section>
 
@@ -349,7 +432,7 @@
 
       <figure class="plate plate-wide">
         <img src="assets/shots/stash-jars-1600.webp" srcset="assets/shots/stash-jars-800.webp 800w, assets/shots/stash-jars-1600.webp 1600w" sizes="(min-width: 90rem) 84rem, 100vw" alt="A row of filled Stash Jars on a hemp-plank ledge: plain glass ones, two with a gold band, one with a diamond band and one on a dark netherite base. Above them, a shelf of buds from every strain." width="1600" height="467" loading="lazy">
-        <figcaption><span>Plate 06</span> Plain, Gilded, Diamond and Netherite. The shelf above holds every strain.</figcaption>
+        <figcaption><span>Plate 07</span> Plain, Gilded, Diamond and Netherite. The shelf above holds every strain.</figcaption>
       </figure>
 
       <h3 class="jars-title">Upgradable Stash Jars</h3>
@@ -466,15 +549,16 @@
           <p>One bud, level I, lasts longer than a pipe. Can't green you out.</p>
         </li>
       </ul>
+      <p class="small center smoke-draw">Every one is drawn: hold the button until the hit lands, 0.8 seconds for a spliff up to 1.6 for the vaporizer. Players around you see it at your mouth, the wisp off it and the cough. With Not Enough Animations or Fresh Animations: Player Extension the moves take their style.</p>
 
       <div class="split m-rail m-gallery" aria-label="Bong pictures">
         <figure class="plate">
           <img src="assets/shots/bong-shelf-1600.webp" srcset="assets/shots/bong-shelf-800.webp 800w, assets/shots/bong-shelf-1600.webp 1600w" sizes="(min-width: 64rem) 42rem, 100vw" alt="Two wooden shelves lined with glass bongs in every stained-glass color." width="1600" height="900" loading="lazy">
-          <figcaption><span>Plate 07</span> Every color of glass, plus tinted.</figcaption>
+          <figcaption><span>Plate 08</span> Every color of glass, plus tinted.</figcaption>
         </figure>
         <figure class="plate">
           <img src="assets/shots/bong-rip-1600.webp" srcset="assets/shots/bong-rip-800.webp 800w, assets/shots/bong-rip-1600.webp 1600w" sizes="(min-width: 64rem) 42rem, 100vw" alt="A player on a dock by the sea holding a bong up to their face, mid-draw." width="1600" height="978" loading="lazy">
-          <figcaption><span>Plate 08</span> Hold to rip. Let go early and you lose nothing.</figcaption>
+          <figcaption><span>Plate 09</span> Hold to rip. Let go early and you lose nothing.</figcaption>
         </figure>
       </div>
       <p class="small center m-more">Bongs come in all sixteen stained-glass colors and you can set one down on a table. It's for show: pick it back up to smoke it.</p>
@@ -531,15 +615,15 @@
       <div class="bento m-rail m-gallery" aria-label="Hash pictures">
         <figure class="plate bento-a">
           <img src="assets/shots/lab-1600.webp" srcset="assets/shots/lab-800.webp 800w, assets/shots/lab-1600.webp 1600w" sizes="(min-width: 64rem) 56rem, 100vw" alt="A wooden workshop with a parquet floor: a Sifting Box filled with water inside a jacket of blue ice, a dry Sifting Box full of kief, two Hemp Presses on magma, a chest, and a counter with hash bars under shelves of buds, kief, hash and rosin." width="1600" height="900" loading="lazy">
-          <figcaption><span>Plate 09</span> The bench. Ice wash on the left, presses on the right.</figcaption>
+          <figcaption><span>Plate 10</span> The bench. Ice wash on the left, presses on the right.</figcaption>
         </figure>
         <figure class="plate bento-b">
           <img src="assets/shots/hash-bench-800.webp" srcset="assets/shots/hash-bench-800.webp 800w, assets/shots/hash-bench-1600.webp 1600w" sizes="(min-width: 64rem) 28rem, 100vw" alt="A sandstone workshop with the Sifting Box, the Hemp Press over a heat source, and pressed hash bars on the counter." width="1600" height="978" loading="lazy">
-          <figcaption><span>Plate 10</span> Sift, press, cut.</figcaption>
+          <figcaption><span>Plate 11</span> Sift, press, cut.</figcaption>
         </figure>
         <figure class="plate bento-c">
           <img src="assets/shots/kif-terrace-800.webp" srcset="assets/shots/kif-terrace-800.webp 800w, assets/shots/kif-terrace-1600.webp 1600w" sizes="(min-width: 64rem) 28rem, 100vw" alt="Sunset over a desert river: a field of ripe Beldía runs up to a whitewashed house with an orange and white awning, where a Sifting Box, a Hemp Press and hash bars stand on the terrace and a wandering trader sits on the cushions." width="1600" height="900" loading="lazy">
-          <figcaption><span>Plate 11</span> Sunset in kif country.</figcaption>
+          <figcaption><span>Plate 12</span> Sunset in kif country.</figcaption>
         </figure>
       </div>
 
@@ -585,7 +669,7 @@
 
       <figure class="plate">
         <img src="assets/shots/kitchen-1600.webp" srcset="assets/shots/kitchen-800.webp 800w, assets/shots/kitchen-1600.webp 1600w" sizes="(min-width: 90rem) 84rem, 100vw" alt="A cozy wooden kitchen: the Decarboxylator, a water cauldron and the Infuser line the counter under framed buds and milk buckets, a farmer villager stands by, and a space cake sits on the table with cookies and brownies around it." width="1600" height="900" loading="lazy">
-        <figcaption><span>Plate 12</span> Oven, rinse, infuse. The farmer is just watching.</figcaption>
+        <figcaption><span>Plate 13</span> Oven, rinse, infuse. The farmer is just watching.</figcaption>
       </figure>
 
       <ol class="chain m-rail" aria-label="From leaf to butter">
@@ -614,7 +698,7 @@
       <div class="split">
         <figure class="plate m-more">
           <img src="assets/shots/kitchen-table-1600.webp" srcset="assets/shots/kitchen-table-800.webp 800w, assets/shots/kitchen-table-1600.webp 1600w" sizes="(min-width: 64rem) 42rem, 100vw" alt="Top-down view of a kitchen table with a space cake, a brownie, a space cookie and cannabutter toast." width="1600" height="978" loading="lazy">
-          <figcaption><span>Plate 13</span> Dinner is served.</figcaption>
+          <figcaption><span>Plate 14</span> Dinner is served.</figcaption>
         </figure>
         <div>
           <ul class="inventory" aria-label="Edibles">
@@ -654,7 +738,7 @@
 
       <figure class="plate plate-wide">
         <img src="assets/shots/wall-1600.webp" srcset="assets/shots/wall-800.webp 800w, assets/shots/wall-1600.webp 1600w" sizes="(min-width: 90rem) 84rem, 100vw" alt="Two small hemp-plank houses flank a row of building blocks, hempcrete, bricks, planks, wool and bales, under a hemp-brick wall hung with the mod's paintings." width="1600" height="334" loading="lazy">
-        <figcaption><span>Plate 14</span> The building sets, with the paintings up top.</figcaption>
+        <figcaption><span>Plate 15</span> The building sets, with the paintings up top.</figcaption>
       </figure>
 
       <ul class="block-grid m-rail" aria-label="Building blocks">
@@ -668,7 +752,7 @@
       <div class="split m-more">
         <figure class="plate">
           <img src="assets/shots/lounge-1600.webp" srcset="assets/shots/lounge-800.webp 800w, assets/shots/lounge-1600.webp 1600w" sizes="(min-width: 64rem) 42rem, 100vw" alt="A hemp-plank room with a parquet floor: a hemp bed under the Marley painting, two banners with the hemp leaf pattern, shelves of glass bongs, a low table with a purple bong, and an armor stand in the hemp outfit." width="1600" height="900" loading="lazy">
-          <figcaption><span>Plate 15</span> The 2.1 furniture, and <i>Marley</i> over the bed.</figcaption>
+          <figcaption><span>Plate 16</span> The 2.1 furniture, and <i>Marley</i> over the bed.</figcaption>
         </figure>
         <div>
           <ul class="inventory" aria-label="Furniture">

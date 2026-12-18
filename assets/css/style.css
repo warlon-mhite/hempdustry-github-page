@@ -4204,3 +4204,107 @@ html:not(.js) .strains-hint { display: none; }
   .jar-creeper h3 { font-size: 2rem; }
   .jar-tip { min-height: 6rem; }
 }
+
+/* ==========================================================================
+   Grow climate (in #indoor) and genetics (in #strains), 2.2
+   ========================================================================== */
+
+.climate, .genetics { margin-top: var(--space-6); padding-top: var(--space-4); border-top: 2px solid var(--ink); }
+.climate-title, .genetics-title { font-size: var(--text-h2); line-height: 1.05; margin-bottom: var(--space-1); }
+.climate-lede, .genetics-lede { font-size: var(--text-lede); line-height: 1.45; color: var(--ink-85); max-width: 60ch; }
+.climate .plate { margin-top: var(--space-4); }
+.climate-blocks { margin-top: var(--space-4); }
+@media (min-width: 64rem) { .climate-blocks { grid-template-columns: repeat(4, 1fr); } }
+.climate-blocks .slot img, .mildew-read .slot img { image-rendering: pixelated; }
+
+.mildew h4, .genetics-more h4 { font-size: var(--text-h3); margin: 0 0 var(--space-2); }
+.mildew { display: grid; gap: var(--space-4); margin-top: var(--space-5); }
+@media (min-width: 56rem) { .mildew { grid-template-columns: 1.25fr 1fr; gap: var(--space-5); } }
+
+.mildew-steps ol { display: grid; gap: var(--space-2); counter-reset: mildew; margin-bottom: var(--space-2); }
+.mildew-steps li { position: relative; counter-increment: mildew; padding-left: 2.25rem; color: var(--ink-85); }
+.mildew-steps li::before {
+  content: counter(mildew);
+  position: absolute;
+  left: 0;
+  top: 0;
+  font-size: 1.6rem;
+  font-weight: 900;
+  line-height: 1;
+  color: var(--ink-35);
+}
+.mildew-steps li b { color: var(--ink); }
+/* the odds, side by side: 1 in 1,500, 1 in 500, 1 in 125 per growth step (as 1 : 3 : 12) */
+.mildew-bar {
+  display: block;
+  width: var(--odds);
+  min-width: 0.75rem;
+  height: 0.5rem;
+  margin-bottom: 0.4rem;
+  background: repeating-linear-gradient(90deg, var(--ink-60) 0 0.5rem, transparent 0.5rem 0.625rem);
+}
+.mildew-steps .small { color: var(--ink-60); }
+
+.mildew-read { padding: var(--space-3); border: 1px solid var(--ink); }
+.mildew-read ul { display: grid; gap: var(--space-2); margin-bottom: var(--space-2); }
+.mildew-read li { display: flex; gap: var(--space-2); align-items: flex-start; }
+.mildew-read .slot { --size: 2.75rem; border-width: 2px; }
+.mildew-read p { color: var(--ink-85); font-size: var(--text-small); }
+.mildew-read p b { color: var(--ink); }
+.mildew-read > .small { color: var(--ink-60); }
+.slot-key { font-family: "Pixelify Sans", var(--font); font-size: 0.95rem; color: #ffffff; text-shadow: 2px 2px 0 #3f3f3f; }
+
+/* genetics: the game's tooltip beside what each of its lines means */
+.genetics-grid { display: grid; gap: var(--space-4); margin-top: var(--space-4); align-items: start; }
+@media (min-width: 56rem) { .genetics-grid { grid-template-columns: auto 1fr; gap: var(--space-5); } }
+
+.mc-tip-fig figcaption { margin-top: var(--space-1); font-size: var(--text-small); color: var(--ink-60); }
+.mc-tip {
+  display: inline-block;
+  min-width: 15rem;
+  padding: 0.55rem 0.9rem 0.65rem;
+  background: #100010;
+  border: 2px solid #100010;
+  box-shadow: inset 0 0 0 2px #2b0a66;
+  font-family: "Pixelify Sans", var(--font);
+  font-size: 1.35rem;
+  line-height: 1.3;
+  color: #aaaaaa;
+  text-shadow: 2px 2px 0 rgb(0 0 0 / 0.55);
+}
+.mc-tip-name { margin-bottom: 0.15rem; }
+
+.gene-list { display: grid; gap: var(--space-3) var(--space-4); counter-reset: gene; }
+@media (min-width: 36rem) { .gene-list { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 80rem) { .gene-list { grid-template-columns: repeat(3, 1fr); } }
+.gene-list li { padding-top: var(--space-2); border-top: 2px solid var(--ink); }
+.gene-list h4 { margin: 0 0 0.35rem; font-size: var(--text-h3); font-weight: 800; letter-spacing: -0.01em; }
+.gene-list p { color: var(--ink-85); font-size: var(--text-small); }
+.tier-ladder { display: flex; flex-wrap: wrap; gap: 2px; margin-bottom: 0.5rem; }
+.tier-ladder span {
+  padding: 0.1rem 0.45rem 0.2rem;
+  background: #100010;
+  color: #ffffff;
+  font-family: "Pixelify Sans", var(--font);
+  font-size: 0.95rem;
+}
+
+.genetics-more { display: grid; gap: var(--space-4); margin-top: var(--space-5); }
+@media (min-width: 56rem) { .genetics-more { grid-template-columns: 1fr 1fr; gap: var(--space-5); } }
+.luck-list { display: grid; gap: 0.35rem; margin-bottom: var(--space-2); }
+.luck-list li { display: flex; gap: 0.75rem; align-items: baseline; color: var(--ink-85); }
+.luck-list li > b { flex: 0 0 4.5rem; font-weight: 900; color: var(--leaf); font-variant-numeric: tabular-nums; }
+.grow-luck .small { color: var(--ink-60); }
+.resists p { color: var(--ink-85); }
+.resists b { color: var(--ink); }
+
+.smoke-draw { max-width: 62ch; margin: var(--space-4) auto 0; }
+
+@media (max-width: 47.99rem) {
+  .climate, .genetics { margin-top: var(--space-5); padding-top: var(--space-3); }
+  /* written after the phone block: the rail's flex has to be said again here */
+  .gene-list.m-rail { display: flex; gap: 0.75rem; }
+  .gene-list.m-rail > li { padding: var(--space-2); border: 1px solid var(--ink-15); border-top: 2px solid var(--ink); background: var(--paper-dim); }
+  .mc-tip { font-size: 1.1rem; min-width: 0; }
+  .mildew-read { padding: var(--space-2); }
+}
