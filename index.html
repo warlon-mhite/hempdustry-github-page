@@ -4,13 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Hempdustry 2 – Minecraft Weed &amp; Cannabis Mod (Fabric, NeoForge &amp; Forge, 1.16.5 to 26.3)</title>
-<meta name="description" content="Free, open-source weed mod for Minecraft Java on Fabric, NeoForge and Forge. Grow twelve cannabis strains indoors or out, keep them in Stash Jars, smoke them in a spliff, pipe, bong or vaporizer, press hash and rosin, bake edibles, build with hemp. Minecraft 26.3, 1.21.11 and 1.21.1, last builds down to 1.16.5; opens GanjaCraft and Hemp-Craft worlds.">
+<meta name="description" content="Free, open-source weed mod for Minecraft Java on Fabric, NeoForge and Forge. Grow twelve cannabis strains indoors or out, each plant with its own genes, keep them in Stash Jars, smoke them in a spliff, pipe, bong or vaporizer, press hash and rosin, bake edibles, build with hemp. Minecraft 26.3, 1.21.11 and 1.21.1, last builds down to 1.16.5; opens GanjaCraft and Hemp-Craft worlds.">
 <link rel="canonical" href="https://hempdustry.fun/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hempdustry 2">
 <meta property="og:url" content="https://hempdustry.fun/">
 <meta property="og:title" content="Hempdustry 2 – the Minecraft cannabis mod">
-<meta property="og:description" content="Grow weed, smoke it, press it into hash, bake it, build with it. A Vanilla+ cannabis mod for Minecraft Java on Fabric, NeoForge and Forge.">
+<meta property="og:description" content="Grow twelve strains, each plant with its own genes. Smoke them, press them into hash, bake them, build with hemp. A Vanilla+ cannabis mod for Minecraft Java on Fabric, NeoForge and Forge.">
 <meta property="og:image" content="https://hempdustry.fun/assets/share/hempdustry-2.jpg">
 <meta property="og:image:secure_url" content="https://hempdustry.fun/assets/share/hempdustry-2.jpg">
 <meta property="og:image:type" content="image/jpeg">
@@ -27,7 +27,7 @@
   "@type": "SoftwareApplication",
   "name": "Hempdustry 2",
   "alternateName": ["Hempdustry", "GanjaCraft"],
-  "description": "A free, open-source cannabis (weed, marijuana, hemp) mod for Minecraft Java Edition on Fabric, NeoForge and Forge. Grow twelve hemp varieties from the Overworld, the Nether and the End, each with its own genes, in fields, grow pots or hydro trays, keep the harvest in Stash Jars, smoke it in a spliff, pipe, bong or vaporizer, sift and press hash and rosin, make cannabutter and edibles, and build with hempcrete, hemp bricks and hemp planks. The Forge 1.16.5 and 1.18.2 builds open and convert GanjaCraft and Hemp-Craft worlds.",
+  "description": "A free, open-source cannabis (weed, marijuana, hemp) mod for Minecraft Java Edition on Fabric, NeoForge and Forge. Grow twelve hemp varieties from the Overworld, the Nether and the End, each plant with its own genes, in fields, grow pots or hydro trays, manage a grow room's climate against powdery mildew, keep the harvest in upgradable Stash Jars, smoke it in a spliff, pipe, bong or vaporizer, sift and press hash and rosin, make cannabutter and edibles, and build with hempcrete, hemp bricks and hemp planks. The Forge 1.16.5 and 1.18.2 builds open and convert GanjaCraft and Hemp-Craft worlds.",
   "url": "https://hempdustry.fun/",
   "image": "https://hempdustry.fun/assets/share/hempdustry-2.jpg",
   "video": {
@@ -43,9 +43,9 @@
   "applicationSubCategory": "Minecraft mod",
   "operatingSystem": "Windows, macOS, Linux (Minecraft Java Edition with Fabric, NeoForge or Forge)",
   "softwareVersion": "2.2.0",
-  "dateModified": "2026-12-18",
+  "dateModified": "2026-12-19",
   "softwareRequirements": "Minecraft Java Edition 26.3, 26.2, 26.1.2, 1.21.11 or 1.21.1 with Fabric Loader and Fabric API, or NeoForge; Minecraft 1.20.1 with Fabric Loader and Fabric API, or Forge; Minecraft 1.18.2 or 1.16.5 with Forge",
-  "keywords": "minecraft cannabis mod, minecraft weed mod, minecraft marijuana mod, minecraft hemp mod, minecraft hash mod, fabric mod, neoforge mod, forge mod, ganjacraft, edibles, bong, grow room, hempcrete",
+  "keywords": "minecraft cannabis mod, minecraft weed mod, minecraft marijuana mod, minecraft hemp mod, minecraft hash mod, minecraft weed strains, cannabis strains, cannabis genetics, terpenes, stash jar, grow climate, powdery mildew, grow room, fabric mod, neoforge mod, forge mod, ganjacraft, hemp-craft, edibles, bong, vaporizer, hempcrete",
   "license": "https://www.gnu.org/licenses/agpl-3.0.html",
   "isAccessibleForFree": true,
   "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -1302,7 +1302,7 @@
   <section id="wiki" class="wiki" aria-labelledby="wiki-title">
     <div class="container">
       <h2 id="wiki-title">The wiki</h2>
-      <p class="lede">The site is the tour. The wiki has the numbers: grow times, effect lengths, recipes, every config key, the tags and the addon API. 41 pages, for players, server owners and pack makers.</p>
+      <p class="lede">The site is the tour. The wiki has the numbers: grow times, every strain's odds, effect lengths, recipes, every config key, the tags and the addon API. 44 pages, for players, server owners and pack makers.</p>
 
       <div class="wiki-cols m-rail" aria-label="Wiki pages">
         <div class="wiki-col">
@@ -1315,10 +1315,28 @@
           </ul>
         </div>
         <div class="wiki-col">
-          <h3>Play</h3>
+          <h3>Grow</h3>
           <ul>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Finding-Hemp" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/indica_flower.png" alt="" width="16" height="16"></span><span><b>Finding Hemp</b>Wild plants, chests, digs and their odds</span></a></li>
             <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Growing-Hemp" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/sativa_seeds.png" alt="" width="16" height="16"></span><span><b>Growing Hemp</b>Soil, light, trimming, harvests</span></a></li>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Indoor-Growing" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/grow_lamp.png" alt="" width="16" height="16"></span><span><b>Indoor Growing</b>Grow Pots, Hydro Trays, Grow Lamps</span></a></li>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Grow-Climate" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/grow_fan.png" alt="" width="16" height="16"></span><span><b>Grow Climate</b>Air, damp, mildew and the four blocks</span></a></li>
+          </ul>
+        </div>
+        <div class="wiki-col">
+          <h3>Strains</h3>
+          <ul>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Strains" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/ender_haze_buds.png" alt="" width="16" height="16"></span><span><b>Strains</b>Every plant side by side, then its rules</span></a></li>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Genetics" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/white_widow_buds.png" alt="" width="16" height="16"></span><span><b>Genetics</b>Chemotype, potency, resin, tiers, terpenes</span></a></li>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Stash-Jar" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/stash_jar.png" alt="" width="16" height="16"></span><span><b>Stash Jar</b>The four jars, blending, the smell</span></a></li>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Custom-Strains" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/beldia_buds.png" alt="" width="16" height="16"></span><span><b>Custom Strains</b>Add your own with a datapack</span></a></li>
+          </ul>
+        </div>
+        <div class="wiki-col">
+          <h3>Smoke and cook</h3>
+          <ul>
             <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Smoking" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/wooden_pipe.png" alt="" width="16" height="16"></span><span><b>Smoking</b>Effects, levels and green-outs</span></a></li>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Smoking-Gear" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/bong.png" alt="" width="16" height="16"></span><span><b>Smoking Gear</b>Spliff, pipe, bong and vaporizer</span></a></li>
             <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Hash-and-Concentrates" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/hashish.png" alt="" width="16" height="16"></span><span><b>Hash and Concentrates</b>Sifting, ice wash, the press</span></a></li>
             <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Edibles" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/space_cake.png" alt="" width="16" height="16"></span><span><b>Edibles</b>When they hit, and how hard</span></a></li>
           </ul>
@@ -1328,8 +1346,8 @@
           <ul>
             <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Server-Guide" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/bell.png" alt="" width="16" height="16"></span><span><b>Server Guide</b>Setting it up for everyone</span></a></li>
             <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Configuration" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/clock.png" alt="" width="16" height="16"></span><span><b>Configuration</b>Every switch in the config file</span></a></li>
+            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Commands" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/spyglass.png" alt="" width="16" height="16"></span><span><b>Commands</b>Reload, inspect a plant, list the config</span></a></li>
             <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Modpack-Guide" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/hemp_bale.png" alt="" width="16" height="16"></span><span><b>Modpack Guide</b>Jars, tags, pipes, recipes, loot</span></a></li>
-            <li><a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Custom-Strains" target="_blank" rel="noopener noreferrer"><span class="slot"><img src="assets/icons/beldia_buds.png" alt="" width="16" height="16"></span><span><b>Custom Strains</b>Add your own with a datapack</span></a></li>
           </ul>
         </div>
         <div class="wiki-col">
@@ -1549,7 +1567,7 @@
           </figure>
         </li>
 
-        <li class="chapter chapter-now m-more">
+        <li class="chapter m-more">
           <div class="chapter-text">
             <p class="chapter-when">2026 · Version 2.1</p>
             <h3>Back where it started</h3>
@@ -1562,6 +1580,29 @@
           <div class="chapter-art chapter-loaders">
             <p><span class="loader-tag loader-fabric">Fabric</span><span class="loader-tag loader-neoforge">NeoForge</span><span class="loader-tag loader-forge">Forge</span></p>
             <p class="chapter-stamp">1.16.5 → 26.3</p>
+          </div>
+        </li>
+
+        <li class="chapter chapter-now m-more">
+          <div class="chapter-text">
+            <p class="chapter-when">December 2026 · Version 2.2</p>
+            <h3>Strains and genetics</h3>
+            <p>With 2.2 the mod grew to twelve varieties, from the Overworld to the deep dark, the Nether and the End, and every plant now carries genes of its own. The harvest goes into Stash Jars that keep the smell in, and a grow room has a climate to manage, mildew included. Geanator translated the mod into Spanish, and a new painting, Gondwana, went up beside the others.</p>
+            <p class="chapter-link"><a href="#strains">Pick a strain.</a></p>
+          </div>
+          <div class="chapter-art chapter-art-slots chapter-art-twelve" aria-hidden="true">
+            <span class="slot"><img src="assets/icons/indica_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/sativa_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/beldia_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/hemp_stem.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/ruderalis_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/cherry_wine_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/white_widow_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/warped_kush_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/crimson_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/ender_haze_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/echo_og_buds.png" alt="" width="16" height="16"></span>
+            <span class="slot"><img src="assets/icons/maui_wowie_buds.png" alt="" width="16" height="16"></span>
           </div>
         </li>
       </ol>

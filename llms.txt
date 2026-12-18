@@ -62,6 +62,7 @@ These use things Minecraft 26.1 and 26.2 added, so the 1.21.x builds do not have
 - [Wiki](https://github.com/warlon-mhite/hempdustry-java/wiki)
 - [Wiki: Installation](https://github.com/warlon-mhite/hempdustry-java/wiki/Installation)
 - [Wiki: Strains](https://github.com/warlon-mhite/hempdustry-java/wiki/Strains)
+- [Wiki: Finding Hemp](https://github.com/warlon-mhite/hempdustry-java/wiki/Finding-Hemp)
 - [Wiki: Genetics](https://github.com/warlon-mhite/hempdustry-java/wiki/Genetics)
 - [Wiki: Grow Climate](https://github.com/warlon-mhite/hempdustry-java/wiki/Grow-Climate)
 - [Wiki: Stash Jar](https://github.com/warlon-mhite/hempdustry-java/wiki/Stash-Jar)
