@@ -4017,3 +4017,190 @@ html[data-strain-dir="prev"]::view-transition-new(strain-copy) { animation: 0.4s
 }
 html:not(.js) .strains-hint { display: none; }
 .strain-pane { scroll-margin-top: 5rem; }
+
+/* ==========================================================================
+   Stash Jar — the four jars, how one works, and a jar to fill (assets/js/stash-jar.js)
+   ========================================================================== */
+
+.jars-title {
+  margin-top: var(--space-5);
+  margin-bottom: var(--space-3);
+  font-size: var(--text-h3);
+}
+
+.jar-path {
+  display: grid;
+  gap: var(--space-3);
+}
+@media (min-width: 36rem) { .jar-path { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 64rem) { .jar-path { grid-template-columns: repeat(4, 1fr); gap: var(--space-5); } }
+
+.jar-path li {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: var(--space-3);
+  border: 1px solid var(--ink);
+}
+.jar-path .slot { margin-bottom: var(--space-2); }
+.jar-path h3 { font-size: var(--text-h3); }
+.jar-path p { color: var(--ink-85); font-size: var(--text-small); }
+.jar-room { margin: 0.15rem 0 0.4rem; }
+.jar-path .jar-room { color: var(--ink-60); }
+.jar-room b { font-size: 1.75rem; font-weight: 900; line-height: 1.1; color: var(--ink); margin-right: 0.15em; }
+
+/* one small grey square per slot of 64: 2, 4, 8, 16 */
+.jar-slots {
+  display: block;
+  width: calc(var(--n) * 0.875rem - 0.125rem);
+  max-width: 100%;
+  height: 0.75rem;
+  margin-bottom: var(--space-2);
+  background: repeating-linear-gradient(90deg, var(--slot-bg) 0 0.75rem, transparent 0.75rem 0.875rem);
+  box-shadow: inset 0 -2px 0 rgb(0 0 0 / 0.18);
+}
+
+/* what the step takes: in the corner on narrow pages, on the gap between two jars when they sit in one row */
+.jar-step {
+  position: absolute;
+  top: var(--space-2);
+  right: var(--space-2);
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.2rem 0.35rem;
+  background: var(--paper);
+  border: 1px solid var(--ink);
+  font-size: var(--text-micro);
+  font-weight: 800;
+}
+.jar-step img { width: 24px; height: 24px; }
+.jar-step::before { content: "+"; font-weight: 800; color: var(--leaf); }
+@media (min-width: 64rem) {
+  .jar-step {
+    top: calc(var(--space-3) + 3.25rem);
+    right: auto;
+    left: calc(var(--space-5) / -2);
+    translate: -50% -50%;
+    flex-direction: column;
+    gap: 0;
+    padding: 0.3rem 0.25rem;
+    z-index: 1;
+  }
+  .jar-step::before { line-height: 1; }
+}
+
+.jar-path-note { margin-top: var(--space-3); }
+.jar-path-note + .jar-how { margin-top: var(--space-5); }
+
+/* ---- the jar to fill ---- */
+.jar-play[hidden] { display: none; }
+.jar-play {
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  border: 1px solid var(--ink);
+  background: var(--paper-dim);
+}
+.jar-play .stash-h { margin-top: 0; }
+
+.jar-play-grid { display: grid; gap: var(--space-4); }
+@media (min-width: 48rem) { .jar-play-grid { grid-template-columns: auto 1fr; gap: var(--space-5); } }
+
+.jar-stage { display: flex; flex-direction: column; align-items: center; gap: var(--space-2); }
+.jar-big { --size: 12rem; border-width: 6px; }
+.jar-big canvas { width: 75%; height: 75%; image-rendering: pixelated; }
+
+.jar-tiers { display: flex; }
+.jar-tiers button, .jar-amount button {
+  font: inherit;
+  font-size: var(--text-small);
+  font-weight: 700;
+  color: var(--ink);
+  background: transparent;
+  border: 1px solid var(--ink);
+  cursor: pointer;
+}
+.jar-tiers button + button, .jar-amount button + button { margin-left: -1px; }
+.jar-tiers button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.15rem;
+  padding: 0.4rem 0.6rem 0.3rem;
+  font-size: var(--text-micro);
+}
+.jar-tiers img { width: 32px; height: 32px; image-rendering: pixelated; }
+.jar-tiers button[aria-pressed="true"], .jar-amount button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.jar-tiers button:disabled { cursor: not-allowed; opacity: 0.4; }
+
+.jar-amount { display: flex; flex-wrap: wrap; align-items: center; margin-bottom: var(--space-2); }
+.jar-amount > span { font-size: var(--text-small); color: var(--ink-60); margin-right: 0.6rem; }
+.jar-amount button { padding: 0.35rem 0.75rem; }
+
+.jar-buds { display: flex; flex-wrap: wrap; gap: 0.35rem; }
+.jar-buds button {
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: pointer;
+}
+.jar-buds .slot { --size: 3rem; border-width: 3px; transition: translate 0.1s ease; }
+.jar-buds button:hover .slot, .jar-buds button:focus-visible .slot { background: #c5c5c5; }
+.jar-buds button:active .slot { translate: 0 2px; }
+.jar-buds button[aria-disabled="true"] .slot { opacity: 0.45; }
+
+/* the game's tooltip: near-black with a violet rim */
+.jar-tip {
+  margin-top: var(--space-3);
+  min-height: 7.5rem;
+  max-width: 26rem;
+  padding: 0.55rem 0.75rem;
+  background: #100010;
+  border: 2px solid #100010;
+  box-shadow: inset 0 0 0 2px #2b0a66;
+  color: #aaaaaa;
+  font-family: "Pixelify Sans", var(--font);
+  font-size: 0.95rem;
+  line-height: 1.35;
+}
+.jar-tip b { color: #ffffff; font-weight: 500; }
+.jar-tip .jar-tip-room { color: #5555ff; }
+.jar-tip .jar-tip-warn { color: #ff5555; }
+.jar-tip i { font-style: normal; }
+
+.jar-actions { display: flex; flex-wrap: wrap; gap: var(--space-1); margin-top: var(--space-3); }
+
+.jar-version { margin-top: var(--space-3); color: var(--ink-60); }
+
+/* ---- creepers smell stash: why the jar exists, a band of its own ---- */
+.jar-creeper {
+  display: grid;
+  gap: var(--space-3);
+  margin-top: var(--space-6);
+  padding: var(--space-4);
+  border-left: 6px solid var(--leaf);
+  background: var(--leaf-wash);
+}
+@media (min-width: 48rem) { .jar-creeper { grid-template-columns: auto 1fr; gap: var(--space-5); align-items: start; } }
+.jar-creeper .slot img { width: 80%; height: 80%; }
+.jar-creeper h3 { font-size: var(--text-h2); line-height: 1; margin-bottom: var(--space-1); }
+.jar-creeper-lede { font-size: var(--text-lede); line-height: 1.4; max-width: 52ch; }
+.jar-creeper-rules { display: grid; gap: var(--space-3); margin-top: var(--space-4); }
+@media (min-width: 64rem) { .jar-creeper-rules { grid-template-columns: repeat(3, 1fr); gap: var(--space-4); } }
+.jar-creeper-rules li { padding-top: var(--space-2); border-top: 2px solid var(--ink); }
+.jar-creeper-rules h4 { margin: 0 0 0.35rem; font-size: var(--text-h3); font-weight: 800; line-height: 1.2; letter-spacing: -0.01em; }
+.jar-creeper-rules p { color: var(--ink-85); }
+
+@media (max-width: 47.99rem) {
+  .jar-path.m-rail { display: flex; gap: 0.75rem; }
+  .jar-path.m-rail > li { padding: var(--space-2); }
+  .jar-path-note { margin-top: var(--space-2); }
+  .js .jar-play.m-fold { padding: var(--space-2); }
+  .js .jar-play.m-fold:not(.is-open) .stash-h { margin-bottom: 0.4rem; }
+  .jar-big { --size: 9rem; border-width: 4px; }
+  .jar-creeper { margin-top: var(--space-5); padding: var(--space-3) var(--space-2); }
+  .jar-creeper .slot-xl { --size: 4rem; }
+  .jar-creeper h3 { font-size: 2rem; }
+  .jar-tip { min-height: 6rem; }
+}
