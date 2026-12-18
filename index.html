@@ -947,10 +947,10 @@
     </div>
   </section>
 
-  <section id="servers" class="servers">
+  <section id="servers" class="servers" data-more="More for packs">
     <div class="container">
       <h2>For servers and modpacks</h2>
-      <p class="lede">Every mechanic has a switch, the machines talk to pipes, and the recipes and strains are plain data. Built to sit in a kitchen-sink pack without a fight.</p>
+      <p class="lede">Every mechanic has a switch, the machines talk to pipes, and the recipes, strains, climate and genetics are plain data. Built to sit in a kitchen-sink pack without a fight.</p>
 
       <div class="config-split" data-cfg-static>
         <figure class="config-card">
@@ -965,7 +965,7 @@
         </figure>
         <div class="config-keys">
           <h3>One file, every switch</h3>
-          <p class="small">Read by the server (one small client section aside), with the same keys on every loader and version. A value out of range is pulled back into it and logged.</p>
+          <p class="small">Read by the server, with the same keys on Fabric, NeoForge and Forge. A value out of range is pulled back into it and logged. Each player's own choices, like the update notice and the animations, live in their own <code>config/hempdustry-client.json</code> since 2.2.</p>
           <ul class="chips" aria-label="What the config can switch off or scale">
             <li class="chip">Effects on or off</li>
             <li class="chip">Green-outs</li>
@@ -979,10 +979,10 @@
             <li class="chip">Crop growth speed</li>
             <li class="chip">Machine speed</li>
             <li class="chip">Infuser times</li>
-            <li class="chip">Loot</li>
-            <li class="chip">Creepers in fields</li>
+            <li class="chip">Mobs drawn to hemp</li>
             <li class="chip">Mildew</li>
-            <li class="chip">Update notice (client)</li>
+            <li class="chip">Plant stress</li>
+            <li class="chip">Loot, one kind at a time</li>
           </ul>
           <p class="small">Ready-made presets (hemp only, no green-outs, fast farming, no loot) are on the <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Server-Guide#presets" target="_blank" rel="noopener noreferrer">Server Guide</a>.</p>
         </div>
@@ -990,20 +990,77 @@
 
       <div class="cfg m-fold" id="config-builder" data-cfg-tool hidden>
         <h3 class="cfg-title">Build your config file</h3>
-        <p class="small cfg-intro">Every key in <code>config/hempdustry.json</code>, the same on every loader and version. Change what you need: the file keeps only that, and the mod fills in the rest at its defaults. Every key is explained on the <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Configuration" target="_blank" rel="noopener noreferrer">Configuration</a> page.</p>
+        <p class="small cfg-intro">Every key in <code>config/hempdustry.json</code>, the same on every loader. Pick your Minecraft version, since 2.2 added keys. Change what you need: the file keeps only that, and the mod fills in the rest at its defaults. Every key is explained on the <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Configuration" target="_blank" rel="noopener noreferrer">Configuration</a> page.</p>
+      </div>
+
+      <div class="srv-world">
+        <figure class="config-card srv-term m-more">
+          <figcaption><span class="config-dots" aria-hidden="true"></span><code>Server console</code></figcaption>
+<pre><code><span class="c"># one world without mildew</span>
+<span class="p">/</span>gamerule hempdustry:mildew false
+<span class="c"># the plant or jar you look at</span>
+<span class="p">/</span>hempdustry inspect
+<span class="c"># every setting, and where it comes from</span>
+<span class="p">/</span>hempdustry config</code></pre>
+          <p class="config-note">Permission level 2, the same as <code>/reload</code> and <code>/gamerule</code>. <code>/hempdustry reload</code> re-reads the config file.</p>
+        </figure>
+        <div class="srv-world-text">
+          <h3>One world at a time</h3>
+          <p class="small">Since 2.2, five switches also have a game rule, so one world can turn a feature off while the others keep it. Each is on by default, and a rule only turns off what the file leaves on.</p>
+          <ul class="chips srv-rules" aria-label="The game rules">
+            <li class="chip"><code>hempdustry:effects</code></li>
+            <li class="chip"><code>hempdustry:green_outs</code></li>
+            <li class="chip"><code>hempdustry:mobs_drawn_to_hemp</code></li>
+            <li class="chip"><code>hempdustry:mildew</code></li>
+            <li class="chip"><code>hempdustry:plant_stress</code></li>
+          </ul>
+          <p class="small">They sit under Hempdustry on the Game Rules screen (under Miscellaneous on 1.21.1), and a world keeps them in its save.</p>
+          <h3>Ask the server</h3>
+          <dl class="srv-cmds">
+            <dt><code>/hempdustry inspect</code></dt>
+            <dd>Look at a plant: its strain and genes, the tier odds of a harvest right now, its light, and what would stress it, give it mildew or hold its growth back. On a Stash Jar, what it holds. It is for operators on purpose: it tells the genes players find out by growing.</dd>
+            <dt><code>/hempdustry config</code></dt>
+            <dd>Every setting the server runs with, and where each comes from: the default, the file or a game rule. Then every datapack entry another pack replaced or added. When anything differs, the same goes into one line of the log at start-up.</dd>
+          </dl>
+        </div>
       </div>
 
       <ul class="soon-grid server-grid m-rail" aria-label="What packs and servers get">
         <li><span class="slot"><img src="assets/icons/hemp_leaf.png" alt="" width="16" height="16"></span><h3>Same jar, both sides</h3><p>The server and every player run the same file. Fabric needs Fabric API, NeoForge and Forge nothing. Java 25 on 26.x, 21 on 1.21, 17 on 1.18.2, 8 on 1.16.5. <a href="#download">Pick the file.</a></p></li>
         <li><span class="slot"><img src="assets/icons/decarboxylated_hemp.png" alt="" width="16" height="16"></span><h3>Recipes are data</h3><p>Every recipe, the Decarboxylator, Infuser and Hemp Press included, is a datapack recipe. KubeJS, CraftTweaker or a plain datapack can rebalance any of them.</p></li>
-        <li><span class="slot"><img src="assets/icons/beldia_buds.png" alt="" width="16" height="16"></span><h3>Strains are data</h3><p>Strains, hash included, are a datapack registry. Edit the shipped ones or add your own. They load with the world, not on <code>/reload</code>.</p></li>
-        <li><span class="slot"><img src="assets/icons/hemp_press.png" alt="" width="16" height="16"></span><h3>Pipes and hoppers</h3><p>The Infuser and the Hemp Press pour into chests, hoppers and any storage, AE2 included. Dispensers water pots, fill trays and pour milk into the Infuser.</p></li>
+        <li><span class="slot"><img src="assets/icons/beldia_buds.png" alt="" width="16" height="16"></span><h3>Strains and genetics are data</h3><p>Strains, hash included, are a datapack registry: edit the shipped ones or add your own. Since 2.2 so are the grow climate (mildew, the fan, the odds of stress) and what each gene step is worth, and you write only the numbers you change. They load with the world, not on <code>/reload</code>.</p></li>
+        <li><span class="slot"><img src="assets/icons/hemp_press.png" alt="" width="16" height="16"></span><h3>Pipes and hoppers</h3><p>The Infuser and the Hemp Press pour into chests, hoppers and any storage, AE2 included. Stash Jars take buds in and hand them out. Dispensers water pots, fill trays and pour milk into the Infuser.</p></li>
         <li><span class="slot"><img src="assets/icons/hydro_tray.png" alt="" width="16" height="16"></span><h3>Other mods' stuff</h3><p>Grow pots and trays take anything in <code>#c:fertilizers</code>. Harvesters wait for the whole plant to ripen and take it down in one go. Convention tags, compost and fuel hook into the rest of a pack with no code.</p></li>
         <li><span class="slot"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"></span><h3>JEI on a server</h3><p>Since 1.21.2 a server doesn't send players its recipes, so on 1.21.11 and 26.x JEI shows the crafting recipes only if it's on the server too. The machine pages show either way.</p></li>
         <li><span class="slot"><img src="assets/icons/emerald.png" alt="" width="16" height="16"></span><h3>Addon events</h3><p>Smoke, eat and infuse events, and a veto, on Fabric and on NeoForge. What addons build on stays put from one version to the next.</p></li>
         <li><span class="slot"><img src="assets/icons/hempcrete_block.png" alt="" width="16" height="16"></span><h3>Worlds keep</h3><p>A world from any Hempdustry 2 version opens on every later one. A GanjaCraft or Hemp-Craft server converts on the <a href="#old-worlds">Forge builds</a>. Moving between Fabric and NeoForge isn't promised.</p></li>
-        <li><span class="slot"><img src="assets/icons/hemp_bale.png" alt="" width="16" height="16"></span><h3>In your modpack</h3><p>Allowed, monetized packs included, as long as the launcher downloads it. Set <code>client.updateCheck</code> to <code>false</code> so players aren't told about updates the pack can't take yet.</p></li>
+        <li><span class="slot"><img src="assets/icons/hemp_bale.png" alt="" width="16" height="16"></span><h3>In your modpack</h3><p>Allowed, monetized packs included, as long as the launcher downloads it. Set <code>client.updateCheck</code> to <code>false</code> so players aren't told about updates the pack can't take yet. Since 2.2 that section starts each player's own file, which a pack update leaves alone.</p></li>
       </ul>
+
+      <div class="srv-mods" id="more-mods">
+        <h3 class="srv-mods-title">Works with more mods</h3>
+        <p class="srv-mods-lede">New in 2.2, on 26.3, 1.21.11 and 1.21.1, on both loaders. Each one loads only when its mod is installed.</p>
+        <ul class="soon-grid srv-mod-grid m-rail" aria-label="Mods 2.2 works with">
+          <li><span class="slot"><img src="assets/icons/bundle.png" alt="" width="16" height="16"></span><h3>Backpacks</h3><p>Buds in a backpack or a bundle give a player away to creepers, as loose buds do, worn or held. Sophisticated Backpacks, Traveler's Backpack and others, and any bag a pack puts in <code>#hempdustry:leaks_the_smell</code>.</p></li>
+          <li><span class="slot"><img src="assets/icons/clock.png" alt="" width="16" height="16"></span><h3>Serene Seasons</h3><p>Hemp rests in winter and grows the other three seasons, like vanilla's crops. Ruderalis and the Nether and End strains grow all year. The seeds' tooltips name their seasons.</p></li>
+          <li><span class="slot"><img src="assets/icons/spyglass.png" alt="" width="16" height="16"></span><h3>Jade and WTHIT</h3><p>Look at a hemp plant: a line gives its air and humidity, and says when it has mildew. Their own settings can turn it off.</p></li>
+          <li><span class="slot"><img src="assets/icons/cherry_wine_buds.png" alt="" width="16" height="16"></span><h3>Terralith</h3><p>The new wild plants grow in its matching biomes too: Ruderalis in its taigas, Cherry Wine in its sakura biomes. Biomes O' Plenty and Regions Unexplored as well.</p></li>
+          <li><span class="slot"><img src="assets/icons/indica_spliff.png" alt="" width="16" height="16"></span><h3>Animation mods</h3><p>The smoking animations take the style of Not Enough Animations, or of Fresh Animations with its Player Extension. Each player can pick vanilla's style or none.</p></li>
+          <li><span class="slot"><img src="assets/icons/stash_jar.png" alt="" width="16" height="16"></span><h3>Carry On</h3><p>It can't lift a hemp plant's root out from under the plant. A Stash Jar it can carry.</p></li>
+          <li><span class="slot"><img src="assets/icons/hopper.png" alt="" width="16" height="16"></span><h3>Storage networks</h3><p>A Stash Jar tells a pipe how much room each strain has left, and a network sees each strain in it already blended. A Dehumidifier's water can be pumped out.</p></li>
+          <li><span class="slot"><img src="assets/icons/scorched_hemp.png" alt="" width="16" height="16"></span><h3>Other mods' furnaces</h3><p>Hemp scorched in another mod's furnace keeps its chemotype, as it does in vanilla's.</p></li>
+        </ul>
+        <div class="srv-only m-more">
+          <h4>On 1.21.1, also</h4>
+          <ul>
+            <li><b>Create's Mechanical Crafter</b> makes the crafts that carry a chemotype, and keeps it.</li>
+            <li><b>Refined Storage</b>: a pattern in fuzzy mode keeps the chemotype it was recorded with.</li>
+            <li><b>EMI</b> shows the same recipe pages as JEI and REI.</li>
+            <li><b>KubeJS</b> has recipe schemas for the mod's own recipe types, the Sifting Box's included.</li>
+            <li><b>Functional Storage</b>: its drawers refuse hash bars, leaf blocks and charas balls, which a compacting drawer would split, losing their chemotype and tier.</li>
+          </ul>
+        </div>
+      </div>
 
       <p class="wiki-more"><img src="assets/icons/knowledge_book.png" alt="" width="16" height="16"><span>On the wiki:</span> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Server-Guide" target="_blank" rel="noopener noreferrer">Server Guide</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Configuration" target="_blank" rel="noopener noreferrer">Configuration</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Commands" target="_blank" rel="noopener noreferrer">Commands</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Modpack-Guide" target="_blank" rel="noopener noreferrer">Modpack Guide</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Tags" target="_blank" rel="noopener noreferrer">Tags</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Datapacks" target="_blank" rel="noopener noreferrer">Datapacks</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Custom-Strains" target="_blank" rel="noopener noreferrer">Custom Strains</a> <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Addon-Development" target="_blank" rel="noopener noreferrer">Addon Development</a></p>
     </div>
@@ -1692,7 +1749,7 @@
         <li>
           <details class="faq-item">
             <summary>Can I have the hemp without the weed?</summary>
-            <p>Yes. Set <code>effects.enabled</code> and <code>effects.greenOut</code> to <code>false</code> in <code>config/hempdustry.json</code> and nothing gets anyone high or greens anyone out. The farming, building and food all stay. <a href="#servers">More switches.</a></p>
+            <p>Yes. Set <code>effects.enabled</code> and <code>effects.greenOut</code> to <code>false</code> in <code>config/hempdustry.json</code> and nothing gets anyone high or greens anyone out. The farming, building and food all stay. On 26.3, 1.21.11 and 1.21.1 one world can do the same alone: <code>/gamerule hempdustry:effects false</code>. <a href="#servers">More switches.</a></p>
           </details>
         </li>
 

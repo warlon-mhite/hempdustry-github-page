@@ -10,7 +10,7 @@
 - Old worlds: the 1.16.5 Forge build opens every GanjaCraft 1.16.5 world (BETA v0.4 to v0.5.1, and 1.0.0 to 1.0.6) and converts it as it loads. The 1.18.2 Forge build opens Hemp-Craft worlds (all three of its builds) and GanjaCraft 1.16.5 worlds. Back up the world, remove the old mod's jar, add Hempdustry, open the world. The old GanjaCraft files still listed on the CurseForge page are a different mod.
 - License: code AGPL-3.0, art and music CC BY-NC-SA 4.0. Free, nothing paywalled. Allowed in modpacks, monetized ones included.
 - Languages: 5 languages in 19 locales. English US/UK/CA/AU/NZ, French FR/CA/CH, German DE/AT/CH, Spanish ES/CL/AR/MX/UY by Geanator (EC and VE adapted with an LLM from his Spanish), and Russian. Russian is incomplete: what 2.1 and 2.2 added shows in English there for now, and contributors are welcome.
-- Optional: JEI and REI recipe pages on both loaders (REI on NeoForge needs 26.3 or 1.21.x; on 26.3 with Architectury API 22.0.5 or newer), EMI on 1.21.1 and 1.20.1 (REI on Forge 1.20.1 needs Architectury and Cloth Config), JEI 10 or REI 8 on 1.18.2, JEI on 1.16.5. Server owners can switch off every drug effect in config/hempdustry.json and keep only industrial hemp.
+- Optional: JEI and REI recipe pages on both loaders (REI on NeoForge needs 26.3 or 1.21.x; on 26.3 with Architectury API 22.0.5 or newer), EMI on 1.21.1 and 1.20.1 (REI on Forge 1.20.1 needs Architectury and Cloth Config), JEI 10 or REI 8 on 1.18.2, JEI on 1.16.5. Server owners can switch off every drug effect in config/hempdustry.json and keep the farming, building and food (below).
 - Worlds from any Hempdustry 2 version open on every later one.
 - Documentation: the wiki (44 pages) has the numbers: installation per version, every variety and where it grows, genetics, the grow climate, effects, recipes, every config key, tags, datapacks, custom strains and the addon API.
 
@@ -45,6 +45,15 @@ These use things Minecraft 26.1 and 26.2 added, so the 1.21.x builds do not have
 - Hemp grows on any soil another mod adds to Minecraft's crop tags.
 - On NeoForge 26.2 the footbag gets about half the kick and jelly legs only slide; on 26.3 NeoForge matches Fabric.
 
+## For servers and modpacks
+
+- Config: config/hempdustry.json, read by the server, the same keys on every loader. Sections effects, world, infuser and loot; `/hempdustry reload` applies a change without a restart (loot also needs `/reload`). Setting `effects.enabled` to false is "hemp only": no drug effects and no green-outs, while farming, building and food stay. 2.2 added `world.plantStress`, nine loot switches (grassSeeds, chestSeeds, chestBuds, archaeologySeeds, barterSeeds, shipwreckFiber, fisherBait, fishingJunk, discs) and, on 1.21.11 and 1.21.1, `world.mildew`; of the 2.1 builds only 26.2's has mildew. A config builder with presets is on the website (https://hempdustry.fun/#config-builder).
+- Client settings: since 2.2 each player's choices (update check, biome tint, ripe aroma, animations, fan puffs, jar puff) live in their own config/hempdustry-client.json, which a modpack update leaves alone. The client section of hempdustry.json only starts that file, once, in a game that has none, so a pack sets its players' starting choices there (updateCheck false, say). Up to 2.1 the client section itself was read.
+- Game rules (2.2): `hempdustry:effects`, `hempdustry:green_outs`, `hempdustry:mobs_drawn_to_hemp`, `hempdustry:mildew` and `hempdustry:plant_stress`, all true by default, turn a feature off in one world; a rule only turns off what the config leaves on. Under Hempdustry on the Game Rules screen, under Miscellaneous on 1.21.1.
+- Commands (2.2, permission level 2): `/hempdustry inspect` tells a plant's strain, genes, harvest tier odds, light, stress, mildew and what holds its growth back, or what a Stash Jar holds; `/hempdustry config` lists every setting with its source (default, file or game rule) and every datapack entry another pack replaced or added.
+- Data: recipes, loot tables and tags are datapack data; strains, terpenes, devices, edibles, green-outs and, since 2.2, the grow climate (mildew odds, fan lane, Dehumidifier reach, stress odds) and the genetics (tier weights, band offsets, resin, resistances) are datapack registries read at world load. Every key of the climate and genetics files is optional.
+- Works with, since 2.2 on 26.3, 1.21.11 and 1.21.1 (each only when installed): backpacks (Sophisticated Backpacks, Traveler's Backpack and others) and bundles leak the smell of buds to creepers; Serene Seasons (hemp rests in winter; Ruderalis and the Nether and End strains grow all year); Jade and WTHIT (a plant's air, humidity and mildew); Terralith, Biomes O' Plenty and Regions Unexplored biomes for the wild plants; Not Enough Animations and Fresh Animations: Player Extension for the smoking animations; Carry On; pipes and storage networks with the Stash Jar and the Dehumidifier; other mods' furnaces keep scorched hemp's chemotype. On 1.21.1 also Create's Mechanical Crafter, Refined Storage, EMI, KubeJS recipe schemas and Functional Storage.
+
 ## Roadmap (no dates)
 
 - 2.2.0, Strains & Genetics: out since 17 December 2026 (above).
@@ -61,6 +70,9 @@ These use things Minecraft 26.1 and 26.2 added, so the 1.21.x builds do not have
 - [Source code and releases on GitHub](https://github.com/warlon-mhite/hempdustry-java)
 - [Wiki](https://github.com/warlon-mhite/hempdustry-java/wiki)
 - [Wiki: Installation](https://github.com/warlon-mhite/hempdustry-java/wiki/Installation)
+- [Wiki: Server Guide](https://github.com/warlon-mhite/hempdustry-java/wiki/Server-Guide)
+- [Wiki: Configuration](https://github.com/warlon-mhite/hempdustry-java/wiki/Configuration)
+- [Wiki: Modpack Guide](https://github.com/warlon-mhite/hempdustry-java/wiki/Modpack-Guide)
 - [Wiki: Strains](https://github.com/warlon-mhite/hempdustry-java/wiki/Strains)
 - [Wiki: Finding Hemp](https://github.com/warlon-mhite/hempdustry-java/wiki/Finding-Hemp)
 - [Wiki: Genetics](https://github.com/warlon-mhite/hempdustry-java/wiki/Genetics)
