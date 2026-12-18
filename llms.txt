@@ -1,20 +1,28 @@
 # Hempdustry 2
 
-> Hempdustry 2 (formerly GanjaCraft) is a free, open-source cannabis mod for Minecraft Java Edition on Fabric and NeoForge (Minecraft 26.3, 1.21.11 and 1.21.1, all still updated; last builds for 26.2 and 26.1.2), on Fabric and Forge (Minecraft 1.20.1, last build) and on Forge (Minecraft 1.18.2 and 1.16.5, last builds). You grow weed (cannabis, marijuana, hemp) in fields, grow pots or hydro trays, smoke it in a spliff, pipe, bong or vaporizer, sift and press it into hash and rosin, cook edibles from cannabutter, and build with hempcrete, hemp bricks and hemp planks. It is designed as a Vanilla+ mod: everything is meant to feel like Mojang shipped it. Current version: 2.1.1, stable, released 13 November 2026 on 26.3, 26.2, 26.1.2, 1.21.11, 1.21.1 and 1.20.1 (2.1.0 came out in October 2026). Only 26.3, 1.21.11 and 1.21.1 keep getting updates; 26.2, 26.1.2 and 1.20.1 end with 2.1.1, and 1.18.2 and 1.16.5 with 2.1.0, whose builds stay available for converting old worlds. Made by Warlon Mhite.
+> Hempdustry 2 (formerly GanjaCraft) is a free, open-source cannabis mod for Minecraft Java Edition on Fabric and NeoForge (Minecraft 26.3, 1.21.11 and 1.21.1, all still updated; last builds for 26.2 and 26.1.2), on Fabric and Forge (Minecraft 1.20.1, last build) and on Forge (Minecraft 1.18.2 and 1.16.5, last builds). You grow weed (cannabis, marijuana, hemp) in fields, grow pots or hydro trays, twelve varieties from the Overworld, the Nether and the End, each plant with its own genes; you keep the harvest in Stash Jars, smoke it in a spliff, pipe, bong or vaporizer, sift and press it into hash and rosin, cook edibles from cannabutter, and build with hempcrete, hemp bricks and hemp planks. It is designed as a Vanilla+ mod: everything is meant to feel like Mojang shipped it. Current version: 2.2.0, stable, released 17 December 2026 on 26.3, 1.21.11 and 1.21.1, Fabric and NeoForge. Only those three versions keep getting updates. The others keep their last build: 2.1.2 on 26.2, 26.1.2 and Forge 1.20.1 (22 November 2026), 2.1.1 on Fabric 1.20.1, and 2.1.0 on 1.18.2 and 1.16.5, whose builds stay available for converting old worlds. Made by Warlon Mhite.
 
 ## Facts
 
 - Game: Minecraft Java Edition only. No Bedrock or Pocket Edition.
 - Loaders: Fabric (needs Fabric API) and NeoForge (needs nothing else) since 2.1.0, and Forge (needs nothing else) on 1.20.1, 1.18.2 and 1.16.5. Install on client and server.
-- Minecraft versions: 26.3, 26.2, 26.1.2, 1.21.11 and 1.21.1 on Fabric and NeoForge, 1.20.1 on Fabric and Forge, 1.18.2 and 1.16.5 on Forge; one download per loader and version, named `hempdustry-<loader>-2.1.1+<minecraft>.jar` (`2.1.0` on 1.18.2 and 1.16.5). The 1.21.1 and 1.20.1 builds lack the Hemp Shelf, the Hemp Harness and canvas bundles; 1.20.1 needs Java 17. The 26.x builds have a few extras (below) and need Java 25; 26.1.2 lacks the footbag, powdery mildew and jelly legs. The 1.18.2 build (Java 17) also lacks the hanging sign, the boat with chest, archaeology finds and outfit trims; the 1.16.5 build (Java 8) lacks those plus the tinted bong, lush caves and goats, and uses iron where newer versions use copper. No build for Bedrock or for the versions in between.
+- Minecraft versions: 26.3, 1.21.11 and 1.21.1 on Fabric and NeoForge with 2.2.0; 26.2 and 26.1.2 on Fabric and NeoForge with 2.1.2; 1.20.1 on Fabric (2.1.1) and Forge (2.1.2); 1.18.2 and 1.16.5 on Forge (2.1.0). One download per loader and version, named `hempdustry-<loader>-<version>+<minecraft>.jar`. Only 26.3, 1.21.11 and 1.21.1 have 2.2 (the varieties, genetics, the Stash Jar and the grow climate). The 1.21.1 and 1.20.1 builds lack the Hemp Shelf, the Hemp Harness and canvas bundles; 1.20.1 needs Java 17. On 1.21.1, which has no pale garden, White Widow's seeds come from woodland mansion chests. The 26.x builds have a few extras (below) and need Java 25; 26.1.2 lacks the footbag, the sulfur cure for mildew and jelly legs. The 1.18.2 build (Java 17) also lacks the hanging sign, the boat with chest, archaeology finds and outfit trims; the 1.16.5 build (Java 8) lacks those plus the tinted bong, lush caves and goats, and uses iron where newer versions use copper. No build for Bedrock or for the versions in between.
 - Old worlds: the 1.16.5 Forge build opens every GanjaCraft 1.16.5 world (BETA v0.4 to v0.5.1, and 1.0.0 to 1.0.6) and converts it as it loads. The 1.18.2 Forge build opens Hemp-Craft worlds (all three of its builds) and GanjaCraft 1.16.5 worlds. Back up the world, remove the old mod's jar, add Hempdustry, open the world. The old GanjaCraft files still listed on the CurseForge page are a different mod.
 - License: code AGPL-3.0, art and music CC BY-NC-SA 4.0. Free, nothing paywalled. Allowed in modpacks, monetized ones included.
-- Languages: 12 (English US/UK/CA/AU/NZ, French FR/CA/CH, German DE/AT/CH, Russian). Russian does not cover 2.1 yet. 2.2.0 adds Spanish in seven locales (ES/CL/AR/MX/UY by Geanator, EC/VE adapted with an LLM from his Spanish).
+- Languages: 5 languages in 19 locales. English US/UK/CA/AU/NZ, French FR/CA/CH, German DE/AT/CH, Spanish ES/CL/AR/MX/UY by Geanator (EC and VE adapted with an LLM from his Spanish), and Russian. Russian is incomplete: what 2.1 and 2.2 added shows in English there for now, and contributors are welcome.
 - Optional: JEI and REI recipe pages on both loaders (REI on NeoForge needs 26.3 or 1.21.x; on 26.3 with Architectury API 22.0.5 or newer), EMI on 1.21.1 and 1.20.1 (REI on Forge 1.20.1 needs Architectury and Cloth Config), JEI 10 or REI 8 on 1.18.2, JEI on 1.16.5. Server owners can switch off every drug effect in config/hempdustry.json and keep only industrial hemp.
 - Worlds from any Hempdustry 2 version open on every later one.
-- Documentation: the wiki (41 pages) has the numbers: installation per version, grow times, effects, recipes, every config key, tags, datapacks, custom strains and the addon API.
+- Documentation: the wiki (44 pages) has the numbers: installation per version, every variety and where it grows, genetics, the grow climate, effects, recipes, every config key, tags, datapacks, custom strains and the addon API.
 
-## What's in 2.1.0
+## What's in 2.2.0
+
+- Eleven new plants. Industrial Hemp, a three-block fibre crop with no flowers (its feral form, Ditchweed, grows wild along rivers and in plains). Ruderalis, the one-block wild ancestor (taigas, trail ruins, sniffer digs). Cherry Wine (cherry groves). White Widow (the pale garden; its wild flower opens at night). Echo OG (the Ancient City: grows only on sculk in the dark and feeds on experience; its effect Hush keeps sculk sensors and the Warden from hearing you). Maui Wowie (planted in water on sand, gravel, clay or mud). Warped Kush (warped nylium, no light needed; piglins covet it). Crimson Weed (hangs from nether wart blocks; hoglins breed on its seeds). Ender Haze (five blocks tall on end stone, wild on the outer End islands; its effect Averted Gaze lets you look endermen in the eye). And one rare sport of Industrial Hemp to find. Farmer villagers sow the ones that grow on farmland.
+- Genetics: every plant rolls its genes when planted and keeps them. Chemotype (THC, CBD, CBG or none), strength (Low to Extra-High), a terpene, resin (more powder from the Sifting Box) and four resistances (drought, overwatering, losing its light, mildew). Every flower gets a quality tier at harvest: Mids, Dank, Top Shelf or Epic, weighed by how well the plant was grown.
+- The Stash Jar: a bundle for the harvest that also stands as a block, like a shulker box. Gilded, Diamond and Netherite upgrades hold up to 1,024 (the Netherite one survives fire and lava). Hoppers, pipes and comparators work with it, and it evens out each variety's quality inside. Opening one lets out a puff of its scent. Gift-wrapped from 24 to 26 December.
+- Grow climate: powdery mildew on every version, rare in the open, likelier under glass and in damp, closed rooms; it spoils part of the harvest and shears clear it. Four blocks keep a grow room healthy: Grow Fan, Dehumidifier, Hygrometer, UV-C Lamp.
+- Also: creepers smell an opened jar or chest of flowers and come for it; a second advancement tab for the varieties and more hidden advancements; smoking animations other players see; a dispenser with shears trims hemp; game rules, `/hempdustry inspect` and `/hempdustry config` for server owners; support for more mods (backpacks, Serene Seasons, Jade and WTHIT, Terralith, Carry On, storage networks and others); an eighth painting, Gondwana.
+
+## What came in 2.1.0
 
 - Three strains: Purple Kush (2 blocks tall, jungles, swamps, lush caves), Lemon Haze (3 blocks tall, savanna to badlands) and Beldía (a Moroccan landrace from the Rif that grows on sand near water; wild on desert riverbanks). Shear plants to trim them. Bees pollinate, chickens and parrots eat seeds, goats eat leaves, creepers sometimes hide in grown fields.
 - Indoor growing: Grow Pot (water bottle + bone meal, 1.5x a good field), Grow Lamp (two extra buds per plant), Hydro Tray (water, fertilizer and a redstone-powered pump, 2x the best field). Losing light or water while flowering stresses a plant; stressed plants lose buds and spoil some into schwag.
@@ -22,24 +30,24 @@
 - Hash: Sifting Box (dry sift to kief, or an ice-water wash to bubble hash), Hemp Press (heated screw press: hashish, filtered hashish, rosin), charas rubbed off ripe plants, moon rocks, hash bars you cut with a sword. No BHO.
 - Kitchen: Decarboxylator oven, cauldron rinse, Infuser, real cannabutter. Six edibles: space cookie, space brownie, space cake, cannabutter toast, dawamesk, bucket of bhang. Delayed onset like real edibles. Plus non-psychoactive hemp foods: toasted hemp seeds, hemp seed bar, hemp milk, siemieniotka.
 - Building: hempcrete, hemp bricks, full fireproof hemp wood set (doors, fences, signs, boats, shelf), hemp parquet, canvas and hemp wool that replace leather and wool, Hemp Bed, Hemp Harness for the happy ghast, canvas bundles, a hemp leaf banner pattern. A dyeable hemp outfit that lasts like leather.
-- Extras: 42 advancements, seven paintings, two original music discs by Nefuß, datapack-defined strains, datapack machine recipes, addon events on both loaders.
+- Extras: an advancement tab (42 advancements, 43 on 26.x), seven paintings, two original music discs by Nefuß, datapack-defined strains, datapack machine recipes, addon events on both loaders.
 
 ## Only on Minecraft 26.x
 
-These use things Minecraft 26.1 and 26.2 added, so the 1.21.x builds do not have them. Both loaders. The 26.1.2 build has the 4:20 time marker, The Munchies, the baby outfit sizes and other mods' farmland, but not the footbag, mildew or jelly legs, which need 26.2.
+These use things Minecraft 26.1 and 26.2 added, so the 1.21.x builds do not have them. Both loaders. The 26.1.2 build has the 4:20 time marker, The Munchies, the baby outfit sizes and other mods' farmland, but not the footbag, the sulfur cure or jelly legs, which need 26.2.
 
 - Footbag: feed a hemp bale to a large sulfur cube; it stops bouncing, floats, and a punch pops it up about two blocks.
-- Powdery mildew: hemp under a roof (glass included) can catch it and pass it to neighbours; a quarter of a mildewed plant's buds become schwag. Shears clear it in a trim window; potent sulfur under water gives a gas that keeps it off, but gassing a flowering plant spoils a tenth of its buds. Fields never get it. `world.mildew` in the config turns it off.
+- Sulfur against mildew: powdery mildew is on every version since 2.2, but only 26.x has vanilla's potent sulfur. Under water it gives off a gas: a plant the gas reaches (about 3 blocks) cannot catch mildew and a mildewed one is cleared, but gassing a flowering plant spoils a tenth of its buds. On 26.2, 2.1.2 keeps the older mildew, under a roof only.
 - Jelly legs: a green-out makes your feet slide and hits knock you further, while it lasts.
 - `/time set hempdustry:four_twenty` puts the Overworld at 4:20 pm.
-- The Munchies: a 43rd advancement, eat while under Hunger and too hungry to sprint.
+- The Munchies: an advancement only 26.x has, eat while under Hunger and too hungry to sprint.
 - The hemp outfit in baby sizes on baby zombies, husks, drowned, zombie villagers and piglins.
 - Hemp grows on any soil another mod adds to Minecraft's crop tags.
 - On NeoForge 26.2 the footbag gets about half the kick and jelly legs only slide; on 26.3 NeoForge matches Fabric.
 
 ## Roadmap (no dates)
 
-- 2.2.0, Strains & Genetics (almost there; ships once the German, Spanish and Russian translations are done; Minecraft 26.3, 1.21.11 and 1.21.1, Fabric and NeoForge): nine new strains (Warped Kush, Crimson Weed, Ender Haze, Echo OG, Maui Wowie, White Widow, Cherry Wine, Ruderalis and one to find) plus Industrial Hemp and its wild form Ditchweed; genetics on every plant (chemotype THC/CBD/CBG/none, terpene, potency, resin, four resistances) and bud tiers (Mids, Dank, Top Shelf, Epic); the Stash Jar in four sizes; a grow-room climate (Grow Fan, Dehumidifier, Hygrometer, UV-C Lamp); creepers that smell a stash; smoking animations; two new effects, Averted Gaze and Hush. A 2.1 world opens on it as it is.
+- 2.2.0, Strains & Genetics: out since 17 December 2026 (above).
 - 2.3.0, Villagers & Economy (being designed): new village jobs and hemp trades for vanilla professions, villagers with their own taste, a different wandering trader now and then, illagers who aren't all enemies.
 - 2.4.0, Breeding & Botany (ideas): mother plants, pollen carried on the air, crossing and naming your own strains.
 
@@ -48,10 +56,13 @@ These use things Minecraft 26.1 and 26.2 added, so the 1.21.x builds do not have
 - [Website](https://hempdustry.fun/)
 - [Download on CurseForge](https://www.curseforge.com/minecraft/mc-mods/ganjacraft)
 - [Which file to download, per Minecraft version and loader](https://hempdustry.fun/#download)
+- [The 2.2.0 changelog](https://github.com/warlon-mhite/hempdustry-java/releases/tag/v2.2.0)
 - [NexusMods](https://www.nexusmods.com/minecraft/mods/218)
 - [Source code and releases on GitHub](https://github.com/warlon-mhite/hempdustry-java)
 - [Wiki](https://github.com/warlon-mhite/hempdustry-java/wiki)
 - [Wiki: Installation](https://github.com/warlon-mhite/hempdustry-java/wiki/Installation)
+- [Wiki: Strains](https://github.com/warlon-mhite/hempdustry-java/wiki/Strains)
+- [Wiki: Genetics](https://github.com/warlon-mhite/hempdustry-java/wiki/Genetics)
 - [Wiki: Minecraft 1.16.5 and GanjaCraft](https://github.com/warlon-mhite/hempdustry-java/wiki/Minecraft-1.16.5-and-GanjaCraft)
 - [Wiki: Minecraft 1.18.2 and Hemp-Craft](https://github.com/warlon-mhite/hempdustry-java/wiki/Minecraft-1.18.2-and-Hemp-Craft)
 - [Discord](https://discord.gg/2UBEb8PzD3)

@@ -1974,13 +1974,19 @@ h2 {
   margin-top: var(--space-5);
 }
 
-.strain-strip li {
+.strain-strip li,
+.strain-strip a {
   display: flex;
   flex-direction: column;
   align-items: center;
   text-align: center;
   gap: 0.15rem;
 }
+
+/* each plant opens its seed packet in #strains */
+.strain-strip a { color: inherit; text-decoration: none; }
+.strain-strip a:hover b,
+.strain-strip a:focus-visible b { text-decoration: underline; text-underline-offset: 0.2em; }
 
 .strain-strip .slot { margin-bottom: 0.4rem; }
 .strain-strip b { font-size: var(--text-small); line-height: 1.2; }
