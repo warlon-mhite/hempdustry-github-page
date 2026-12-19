@@ -774,7 +774,8 @@ h2 {
   background: var(--ink-15);
 }
 
-@media (min-width: 21rem) {
+/* four across only once "advancements" fits in a quarter of the row */
+@media (min-width: 22.5rem) {
   .stat-grid { grid-template-columns: repeat(4, 1fr); }
 }
 
@@ -3369,6 +3370,15 @@ a.dl-mirror:hover .logo { color: var(--paper); }
   .mc-picker { grid-template-columns: repeat(3, 1fr); }
   .mc-picker label > span { padding: 0.55rem 0.6rem; }
   .mc-picker b { font-size: 1.15rem; }
+}
+
+/* the narrowest phones: "1.21.11" has to fit in a third of the row, and a file's two buttons stack */
+@media (max-width: 22.49rem) {
+  .mc-picker { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .mc-picker label > span { padding: 0.5rem 0.35rem; }
+  .mc-picker b { font-size: 1rem; }
+  .mc-picker small { letter-spacing: 0; }
+  .dl-actions { flex-wrap: wrap; }
 }
 
 /* ==========================================================================
