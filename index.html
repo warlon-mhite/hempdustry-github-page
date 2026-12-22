@@ -988,9 +988,15 @@
         </div>
       </div>
 
-      <div class="cfg m-fold" id="config-builder" data-cfg-tool hidden>
+      <div class="cfg" id="config-builder" data-cfg-tool hidden>
         <h3 class="cfg-title">Build your config file</h3>
-        <p class="small cfg-intro">Every key in <code>config/hempdustry.json</code>, the same on every loader. Pick your Minecraft version, since 2.2 added keys. Change what you need: the file keeps only that, and the mod fills in the rest at its defaults. Every key is explained on the <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Configuration" target="_blank" rel="noopener noreferrer">Configuration</a> page.</p>
+        <p class="small cfg-intro">Pick what you’d like different, download the file, drop it in your game. For Hempdustry 2.2 and every version back to 2.0.</p>
+        <div class="cfg-gate">
+          <p class="small">The file goes on the computer you play on, so it’s easier from there. You can still make it here.</p>
+          <button type="button" class="button" aria-expanded="false" aria-controls="cfg-tool">Open the config builder</button>
+        </div>
+        <div class="cfg-tool" id="cfg-tool"></div>
+        <p class="small cfg-wiki">Every setting in detail: <a href="https://github.com/warlon-mhite/hempdustry-java/wiki/Configuration" target="_blank" rel="noopener noreferrer">Configuration</a> on the wiki.</p>
       </div>
 
       <div class="srv-world">

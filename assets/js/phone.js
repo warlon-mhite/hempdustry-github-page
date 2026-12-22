@@ -1,6 +1,6 @@
 // A shorter page on a phone. Three tools, all marked up in index.html and drawn in style.css (Phones):
 //   .m-rail  a row of cards that swipes sideways, with dots under it
-//   .m-fold  a side part that folds to its heading (music, advancements, languages, config builder, old worlds)
+//   .m-fold  a side part that folds to its heading (music, advancements, languages, old worlds)
 //   .m-more  the second half of a section, behind one button per section (its label is the section's data-more)
 // Wider screens and readers without JS get the whole page as it is: nothing here hides anything above the breakpoint.
 (function () {
